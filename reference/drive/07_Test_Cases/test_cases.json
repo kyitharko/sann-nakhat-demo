@@ -1,0 +1,266 @@
+[
+  {
+    "rule_id": "RASI-001",
+    "inputs": {
+      "longitude": 0
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "RASI-001",
+    "inputs": {
+      "longitude": 107999
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "RASI-001",
+    "inputs": {
+      "longitude": 108000
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "RASI-001",
+    "inputs": {
+      "longitude": 1295999
+    },
+    "expected": 12,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "RASI-001",
+    "inputs": {
+      "longitude": 797820
+    },
+    "expected": 8,
+    "origin": "SRC-002 p6 example"
+  },
+  {
+    "rule_id": "NAKHAT-001",
+    "inputs": {
+      "longitude": 0
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "NAKHAT-001",
+    "inputs": {
+      "longitude": 47999
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "NAKHAT-001",
+    "inputs": {
+      "longitude": 48000
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "NAKHAT-001",
+    "inputs": {
+      "longitude": 1295999
+    },
+    "expected": 27,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "PADA-001",
+    "inputs": {
+      "longitude": 0
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "PADA-001",
+    "inputs": {
+      "longitude": 11999
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "PADA-001",
+    "inputs": {
+      "longitude": 12000
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "PADA-001",
+    "inputs": {
+      "longitude": 47999
+    },
+    "expected": 4,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "PADA-001",
+    "inputs": {
+      "longitude": 48000
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "PADA-001",
+    "inputs": {
+      "longitude": 1295999
+    },
+    "expected": 4,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-001",
+    "inputs": {
+      "moon": 303120,
+      "sun": 819960
+    },
+    "expected": 19,
+    "origin": "SRC-002 printed p14 example 2"
+  },
+  {
+    "rule_id": "YOGA-001",
+    "inputs": {
+      "sun": 1057800,
+      "moon": 710400
+    },
+    "expected": 10,
+    "origin": "SRC-002 printed pp16–17 example 3"
+  },
+  {
+    "rule_id": "TITHI-001",
+    "inputs": {
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "YOGA-001",
+    "inputs": {
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-001",
+    "inputs": {
+      "moon": 43199,
+      "sun": 0
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "YOGA-001",
+    "inputs": {
+      "moon": 43199,
+      "sun": 0
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-001",
+    "inputs": {
+      "moon": 43200,
+      "sun": 0
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "YOGA-001",
+    "inputs": {
+      "moon": 43200,
+      "sun": 0
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-001",
+    "inputs": {
+      "moon": 0,
+      "sun": 1
+    },
+    "expected": 30,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "YOGA-001",
+    "inputs": {
+      "moon": 0,
+      "sun": 1
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-001",
+    "inputs": {
+      "moon": 1295999,
+      "sun": 0
+    },
+    "expected": 30,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "YOGA-001",
+    "inputs": {
+      "moon": 1295999,
+      "sun": 0
+    },
+    "expected": 27,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-001",
+    "inputs": {
+      "moon": 648000,
+      "sun": 648000
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "YOGA-001",
+    "inputs": {
+      "moon": 648000,
+      "sun": 648000
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-001",
+    "inputs": {
+      "moon": 48000,
+      "sun": 0
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "YOGA-001",
+    "inputs": {
+      "moon": 48000,
+      "sun": 0
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  }
+]

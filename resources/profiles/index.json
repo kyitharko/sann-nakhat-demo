@@ -1,0 +1,8 @@
+{
+  "default": "vedic_rao_2000",
+  "profiles": [
+    "vedic_rao_2000.json",
+    "traditional_burmese.json",
+    "sann.json"
+  ]
+}

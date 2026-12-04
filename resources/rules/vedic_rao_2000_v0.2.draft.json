@@ -1,0 +1,1073 @@
+{
+  "schema_version": "0.2.0",
+  "pack_id": "vedic_rao_2000",
+  "version": "0.2.0",
+  "status": "draft",
+  "engine_compatibility": "prototype-int-v2",
+  "coordinate_convention": "geocentric sidereal longitude; already computed; no ephemeris implemented",
+  "rules": [
+    {
+      "rule_id": "RASI-001",
+      "version": "0.1.0",
+      "source": {
+        "source_id": "SRC-002",
+        "sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+        "section": "1.3.2",
+        "printed_pages": [
+          6
+        ],
+        "pdf_pages": [
+          18
+        ]
+      },
+      "inputs": {
+        "longitude": {
+          "type": "integer",
+          "unit": "arcsecond",
+          "min": 0,
+          "max": 1295999
+        }
+      },
+      "output": {
+        "type": "integer",
+        "unit": "rasi_index"
+      },
+      "expression": {
+        "op": "add",
+        "args": [
+          {
+            "op": "floor_div",
+            "args": [
+              {
+                "ref": "longitude"
+              },
+              {
+                "const": 108000
+              }
+            ]
+          },
+          {
+            "const": 1
+          }
+        ]
+      },
+      "status": "draft",
+      "description": "1-based rasi index"
+    },
+    {
+      "rule_id": "NAKHAT-001",
+      "version": "0.1.0",
+      "source": {
+        "source_id": "SRC-002",
+        "sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+        "section": "1.3.6",
+        "printed_pages": [
+          10,
+          11
+        ],
+        "pdf_pages": [
+          22,
+          23
+        ]
+      },
+      "inputs": {
+        "longitude": {
+          "type": "integer",
+          "unit": "arcsecond",
+          "min": 0,
+          "max": 1295999
+        }
+      },
+      "output": {
+        "type": "integer",
+        "unit": "nakshatra_index"
+      },
+      "expression": {
+        "op": "add",
+        "args": [
+          {
+            "op": "floor_div",
+            "args": [
+              {
+                "ref": "longitude"
+              },
+              {
+                "const": 48000
+              }
+            ]
+          },
+          {
+            "const": 1
+          }
+        ]
+      },
+      "status": "draft",
+      "description": "1-based index, standard 27 scheme only"
+    },
+    {
+      "rule_id": "PADA-001",
+      "version": "0.1.0",
+      "source": {
+        "source_id": "SRC-002",
+        "sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+        "section": "1.3.6",
+        "printed_pages": [
+          10,
+          11
+        ],
+        "pdf_pages": [
+          22,
+          23
+        ]
+      },
+      "inputs": {
+        "longitude": {
+          "type": "integer",
+          "unit": "arcsecond",
+          "min": 0,
+          "max": 1295999
+        }
+      },
+      "output": {
+        "type": "integer",
+        "unit": "pada_index"
+      },
+      "expression": {
+        "op": "add",
+        "args": [
+          {
+            "op": "floor_div",
+            "args": [
+              {
+                "op": "mod",
+                "args": [
+                  {
+                    "ref": "longitude"
+                  },
+                  {
+                    "const": 48000
+                  }
+                ]
+              },
+              {
+                "const": 12000
+              }
+            ]
+          },
+          {
+            "const": 1
+          }
+        ]
+      },
+      "status": "draft",
+      "description": "1-based quarter within nakshatra"
+    },
+    {
+      "rule_id": "TITHI-001",
+      "version": "0.1.0",
+      "source": {
+        "source_id": "SRC-002",
+        "sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+        "section": "1.3.8.1",
+        "printed_pages": [
+          12,
+          13,
+          14
+        ],
+        "pdf_pages": [
+          24,
+          25,
+          26
+        ]
+      },
+      "inputs": {
+        "moon": {
+          "type": "integer",
+          "unit": "arcsecond",
+          "min": 0,
+          "max": 1295999
+        },
+        "sun": {
+          "type": "integer",
+          "unit": "arcsecond",
+          "min": 0,
+          "max": 1295999
+        }
+      },
+      "output": {
+        "type": "integer",
+        "unit": "tithi_index"
+      },
+      "expression": {
+        "op": "add",
+        "args": [
+          {
+            "op": "floor_div",
+            "args": [
+              {
+                "op": "mod",
+                "args": [
+                  {
+                    "op": "sub",
+                    "args": [
+                      {
+                        "ref": "moon"
+                      },
+                      {
+                        "ref": "sun"
+                      }
+                    ]
+                  },
+                  {
+                    "const": 1296000
+                  }
+                ]
+              },
+              {
+                "const": 43200
+              }
+            ]
+          },
+          {
+            "const": 1
+          }
+        ]
+      },
+      "status": "draft",
+      "description": "1-based lunar day, not Myanmar civil calendar date"
+    },
+    {
+      "rule_id": "YOGA-001",
+      "version": "0.1.0",
+      "source": {
+        "source_id": "SRC-002",
+        "sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+        "section": "1.3.9",
+        "printed_pages": [
+          15,
+          16,
+          17
+        ],
+        "pdf_pages": [
+          27,
+          28,
+          29
+        ]
+      },
+      "inputs": {
+        "moon": {
+          "type": "integer",
+          "unit": "arcsecond",
+          "min": 0,
+          "max": 1295999
+        },
+        "sun": {
+          "type": "integer",
+          "unit": "arcsecond",
+          "min": 0,
+          "max": 1295999
+        }
+      },
+      "output": {
+        "type": "integer",
+        "unit": "yoga_index"
+      },
+      "expression": {
+        "op": "add",
+        "args": [
+          {
+            "op": "floor_div",
+            "args": [
+              {
+                "op": "mod",
+                "args": [
+                  {
+                    "op": "add",
+                    "args": [
+                      {
+                        "ref": "moon"
+                      },
+                      {
+                        "ref": "sun"
+                      }
+                    ]
+                  },
+                  {
+                    "const": 1296000
+                  }
+                ]
+              },
+              {
+                "const": 48000
+              }
+            ]
+          },
+          {
+            "const": 1
+          }
+        ]
+      },
+      "status": "draft",
+      "description": "1-based Sun-Moon yoga"
+    },
+    {
+      "rule_id": "RASI-002",
+      "version": "0.2.0",
+      "source": {
+        "source_id": "SRC-002",
+        "sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+        "section": "1.3.2",
+        "printed_pages": [
+          6,
+          7
+        ],
+        "pdf_pages": [
+          18,
+          19
+        ]
+      },
+      "inputs": {
+        "longitude": {
+          "type": "integer",
+          "unit": "arcsecond",
+          "min": 0,
+          "max": 1295999
+        }
+      },
+      "output": {
+        "type": "integer",
+        "unit": "arcsecond"
+      },
+      "expression": {
+        "op": "mod",
+        "args": [
+          {
+            "ref": "longitude"
+          },
+          {
+            "const": 108000
+          }
+        ]
+      },
+      "status": "draft",
+      "description": "Offset within rasi, before display rounding."
+    },
+    {
+      "rule_id": "BHAVA-001",
+      "version": "0.2.0",
+      "source": {
+        "source_id": "SRC-002",
+        "sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+        "section": "1.3.3",
+        "printed_pages": [
+          7
+        ],
+        "pdf_pages": [
+          19
+        ]
+      },
+      "inputs": {
+        "planet_rasi": {
+          "type": "integer",
+          "unit": "rasi_index",
+          "min": 1,
+          "max": 12
+        },
+        "reference_rasi": {
+          "type": "integer",
+          "unit": "rasi_index",
+          "min": 1,
+          "max": 12
+        }
+      },
+      "output": {
+        "type": "integer",
+        "unit": "house_index"
+      },
+      "expression": {
+        "op": "add",
+        "args": [
+          {
+            "op": "mod",
+            "args": [
+              {
+                "op": "sub",
+                "args": [
+                  {
+                    "ref": "planet_rasi"
+                  },
+                  {
+                    "ref": "reference_rasi"
+                  }
+                ]
+              },
+              {
+                "const": 12
+              }
+            ]
+          },
+          {
+            "const": 1
+          }
+        ]
+      },
+      "status": "draft",
+      "description": "Whole-sign house relative to selected reference rasi."
+    },
+    {
+      "rule_id": "BHAVA-002",
+      "version": "0.2.0",
+      "source": {
+        "source_id": "SRC-002",
+        "sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+        "section": "1.3.3",
+        "printed_pages": [
+          7
+        ],
+        "pdf_pages": [
+          19
+        ]
+      },
+      "inputs": {
+        "house": {
+          "type": "integer",
+          "unit": "house_index",
+          "min": 1,
+          "max": 12
+        },
+        "reference_rasi": {
+          "type": "integer",
+          "unit": "rasi_index",
+          "min": 1,
+          "max": 12
+        }
+      },
+      "output": {
+        "type": "integer",
+        "unit": "rasi_index"
+      },
+      "expression": {
+        "op": "add",
+        "args": [
+          {
+            "op": "mod",
+            "args": [
+              {
+                "op": "sub",
+                "args": [
+                  {
+                    "op": "add",
+                    "args": [
+                      {
+                        "ref": "house"
+                      },
+                      {
+                        "ref": "reference_rasi"
+                      }
+                    ]
+                  },
+                  {
+                    "const": 2
+                  }
+                ]
+              },
+              {
+                "const": 12
+              }
+            ]
+          },
+          {
+            "const": 1
+          }
+        ]
+      },
+      "status": "draft",
+      "description": "Inverse mapping from house to rasi."
+    },
+    {
+      "rule_id": "KARANA-001",
+      "version": "0.2.0",
+      "source": {
+        "source_id": "SRC-002",
+        "sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+        "section": "1.3.10",
+        "printed_pages": [
+          17
+        ],
+        "pdf_pages": [
+          29
+        ]
+      },
+      "inputs": {
+        "moon": {
+          "type": "integer",
+          "unit": "arcsecond",
+          "min": 0,
+          "max": 1295999
+        },
+        "sun": {
+          "type": "integer",
+          "unit": "arcsecond",
+          "min": 0,
+          "max": 1295999
+        }
+      },
+      "output": {
+        "type": "integer",
+        "unit": "karana_slot_index"
+      },
+      "expression": {
+        "op": "add",
+        "args": [
+          {
+            "op": "floor_div",
+            "args": [
+              {
+                "op": "mod",
+                "args": [
+                  {
+                    "op": "sub",
+                    "args": [
+                      {
+                        "ref": "moon"
+                      },
+                      {
+                        "ref": "sun"
+                      }
+                    ]
+                  },
+                  {
+                    "const": 1296000
+                  }
+                ]
+              },
+              {
+                "const": 21600
+              }
+            ]
+          },
+          {
+            "const": 1
+          }
+        ]
+      },
+      "status": "draft",
+      "description": "One-based half-tithi slot; 60 slots per lunar cycle."
+    },
+    {
+      "rule_id": "KARANA-002",
+      "version": "0.2.0",
+      "source": {
+        "source_id": "SRC-002",
+        "sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+        "section": "1.3.10",
+        "printed_pages": [
+          17
+        ],
+        "pdf_pages": [
+          29
+        ]
+      },
+      "inputs": {
+        "slot": {
+          "type": "integer",
+          "unit": "karana_slot_index",
+          "min": 1,
+          "max": 60
+        }
+      },
+      "output": {
+        "type": "integer",
+        "unit": "karana_id"
+      },
+      "expression": {
+        "lookup": "karana_cycle",
+        "index": {
+          "op": "sub",
+          "args": [
+            {
+              "ref": "slot"
+            },
+            {
+              "const": 1
+            }
+          ]
+        }
+      },
+      "status": "draft",
+      "description": "Karana ID from 60-slot table based on source sequence."
+    },
+    {
+      "rule_id": "HORA-001",
+      "version": "0.2.0",
+      "source": {
+        "source_id": "SRC-002",
+        "sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+        "section": "1.3.11",
+        "printed_pages": [
+          17
+        ],
+        "pdf_pages": [
+          29
+        ]
+      },
+      "inputs": {
+        "elapsed": {
+          "type": "integer",
+          "unit": "second",
+          "min": 0,
+          "max": 100799
+        },
+        "day_duration": {
+          "type": "integer",
+          "unit": "second",
+          "min": 1,
+          "max": 100800
+        }
+      },
+      "output": {
+        "type": "integer",
+        "unit": "hora_index"
+      },
+      "expression": {
+        "op": "add",
+        "args": [
+          {
+            "op": "floor_div",
+            "args": [
+              {
+                "op": "mul",
+                "args": [
+                  {
+                    "ref": "elapsed"
+                  },
+                  {
+                    "const": 24
+                  }
+                ]
+              },
+              {
+                "ref": "day_duration"
+              }
+            ]
+          },
+          {
+            "const": 1
+          }
+        ]
+      },
+      "status": "draft",
+      "description": "24 equal portions of supplied sunrise-to-next-sunrise interval; exact integer seconds; bounds 28h technical guard, not source rule.",
+      "constraints": [
+        {
+          "lt": [
+            "elapsed",
+            "day_duration"
+          ]
+        }
+      ]
+    },
+    {
+      "rule_id": "HORA-002",
+      "version": "0.2.0",
+      "source": {
+        "source_id": "SRC-002",
+        "sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+        "section": "1.3.11",
+        "printed_pages": [
+          17
+        ],
+        "pdf_pages": [
+          29
+        ]
+      },
+      "inputs": {
+        "weekday": {
+          "type": "integer",
+          "unit": "weekday_sunday_1",
+          "min": 1,
+          "max": 7
+        },
+        "hora": {
+          "type": "integer",
+          "unit": "hora_index",
+          "min": 1,
+          "max": 24
+        }
+      },
+      "output": {
+        "type": "integer",
+        "unit": "graha_id"
+      },
+      "expression": {
+        "lookup": "hora_cycle",
+        "index": {
+          "op": "mod",
+          "args": [
+            {
+              "op": "sub",
+              "args": [
+                {
+                  "op": "add",
+                  "args": [
+                    {
+                      "lookup": "weekday_hora_offset",
+                      "index": {
+                        "op": "sub",
+                        "args": [
+                          {
+                            "ref": "weekday"
+                          },
+                          {
+                            "const": 1
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "ref": "hora"
+                    }
+                  ]
+                },
+                {
+                  "const": 1
+                }
+              ]
+            },
+            {
+              "const": 7
+            }
+          ]
+        }
+      },
+      "status": "draft",
+      "description": "Weekday Sunday=1; first hora weekday lord; rotate through source order."
+    },
+    {
+      "rule_id": "AYAN-001",
+      "version": "0.2.0",
+      "source": {
+        "source_id": "SRC-002",
+        "sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+        "section": "1.3.13",
+        "printed_pages": [
+          18
+        ],
+        "pdf_pages": [
+          30
+        ]
+      },
+      "inputs": {
+        "tropical_longitude": {
+          "type": "integer",
+          "unit": "arcsecond_tropical",
+          "min": 0,
+          "max": 1295999
+        },
+        "ayanamsa": {
+          "type": "integer",
+          "unit": "arcsecond",
+          "min": -1295999,
+          "max": 1295999
+        }
+      },
+      "output": {
+        "type": "integer",
+        "unit": "arcsecond"
+      },
+      "expression": {
+        "op": "mod",
+        "args": [
+          {
+            "op": "sub",
+            "args": [
+              {
+                "ref": "tropical_longitude"
+              },
+              {
+                "ref": "ayanamsa"
+              }
+            ]
+          },
+          {
+            "const": 1296000
+          }
+        ]
+      },
+      "status": "draft",
+      "description": "Subtract supplied ayanamsa; date-dependent value not computed."
+    },
+    {
+      "rule_id": "NAKHAT-002",
+      "version": "0.2.0",
+      "source": {
+        "source_id": "SRC-002",
+        "sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+        "section": "1.3.6",
+        "printed_pages": [
+          10,
+          11
+        ],
+        "pdf_pages": [
+          22,
+          23
+        ]
+      },
+      "inputs": {
+        "nakshatra": {
+          "type": "integer",
+          "unit": "nakshatra_index",
+          "min": 1,
+          "max": 27
+        }
+      },
+      "output": {
+        "type": "integer",
+        "unit": "graha_id"
+      },
+      "expression": {
+        "lookup": "nakshatra_lords",
+        "index": {
+          "op": "sub",
+          "args": [
+            {
+              "ref": "nakshatra"
+            },
+            {
+              "const": 1
+            }
+          ]
+        }
+      },
+      "status": "draft",
+      "description": "Vimsottari lord ID from source Table 2."
+    },
+    {
+      "rule_id": "TITHI-002",
+      "version": "0.2.0",
+      "source": {
+        "source_id": "SRC-002",
+        "sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+        "section": "1.3.8.1",
+        "printed_pages": [
+          12,
+          13
+        ],
+        "pdf_pages": [
+          24,
+          25
+        ]
+      },
+      "inputs": {
+        "tithi": {
+          "type": "integer",
+          "unit": "tithi_index",
+          "min": 1,
+          "max": 30
+        }
+      },
+      "output": {
+        "type": "integer",
+        "unit": "paksha_index"
+      },
+      "expression": {
+        "op": "add",
+        "args": [
+          {
+            "op": "floor_div",
+            "args": [
+              {
+                "op": "sub",
+                "args": [
+                  {
+                    "ref": "tithi"
+                  },
+                  {
+                    "const": 1
+                  }
+                ]
+              },
+              {
+                "const": 15
+              }
+            ]
+          },
+          {
+            "const": 1
+          }
+        ]
+      },
+      "status": "draft",
+      "description": "1 waxing, 2 waning; per source."
+    },
+    {
+      "rule_id": "TITHI-003",
+      "version": "0.2.0",
+      "source": {
+        "source_id": "SRC-002",
+        "sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+        "section": "1.3.8.1",
+        "printed_pages": [
+          12,
+          13
+        ],
+        "pdf_pages": [
+          24,
+          25
+        ]
+      },
+      "inputs": {
+        "tithi": {
+          "type": "integer",
+          "unit": "tithi_index",
+          "min": 1,
+          "max": 30
+        }
+      },
+      "output": {
+        "type": "integer",
+        "unit": "paksha_tithi_index"
+      },
+      "expression": {
+        "op": "add",
+        "args": [
+          {
+            "op": "mod",
+            "args": [
+              {
+                "op": "sub",
+                "args": [
+                  {
+                    "ref": "tithi"
+                  },
+                  {
+                    "const": 1
+                  }
+                ]
+              },
+              {
+                "const": 15
+              }
+            ]
+          },
+          {
+            "const": 1
+          }
+        ]
+      },
+      "status": "draft",
+      "description": "Tithi within fortnight."
+    }
+  ],
+  "tables": {
+    "karana_cycle": [
+      11,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "hora_cycle": [
+      7,
+      5,
+      3,
+      1,
+      6,
+      4,
+      2
+    ],
+    "weekday_hora_offset": [
+      3,
+      6,
+      2,
+      5,
+      1,
+      4,
+      0
+    ],
+    "nakshatra_lords": [
+      9,
+      6,
+      1,
+      2,
+      3,
+      8,
+      5,
+      7,
+      4,
+      9,
+      6,
+      1,
+      2,
+      3,
+      8,
+      5,
+      7,
+      4,
+      9,
+      6,
+      1,
+      2,
+      3,
+      8,
+      5,
+      7,
+      4
+    ]
+  }
+}

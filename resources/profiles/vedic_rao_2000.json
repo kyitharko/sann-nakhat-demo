@@ -1,0 +1,145 @@
+{
+  "profile_id": "vedic_rao_2000",
+  "version": "0.1.0",
+  "status": "available_research_draft",
+  "calculation_enabled": true,
+  "name_my": "ဝေဒ (Vedic) — Rao 2000",
+  "name_en": "Vedic — P.V.R. Narasimha Rao (2000), Chapter 1",
+  "status_my": "အသုံးပြုနိုင်သည် — သုတေသနမူကြမ်း",
+  "status_en": "Available — research draft",
+  "rule_pack": "rules/vedic_rao_2000_v0.2.draft.json",
+  "terminology": "terminology/terminology_v0.2.json",
+  "chart_layout": "chart_layouts/south_indian.json",
+  "astronomy": {
+    "provider": "swisseph",
+    "defaults": {
+      "ayanamsa": "LAHIRI",
+      "node": "mean",
+      "ephemeris_mode": "moshier",
+      "sunrise": "upper_limb_refraction"
+    },
+    "options": {
+      "ayanamsa": [
+        "LAHIRI",
+        "LAHIRI_1940",
+        "LAHIRI_VP285",
+        "LAHIRI_ICRC"
+      ],
+      "node": [
+        "mean",
+        "true"
+      ],
+      "ephemeris_mode": [
+        "moshier",
+        "swiss_files"
+      ],
+      "sunrise": [
+        "upper_limb_refraction",
+        "disc_center_no_refraction",
+        "hindu_rising"
+      ]
+    },
+    "bodies": [
+      {
+        "graha_id": 1,
+        "body": "sun"
+      },
+      {
+        "graha_id": 2,
+        "body": "moon"
+      },
+      {
+        "graha_id": 3,
+        "body": "mars"
+      },
+      {
+        "graha_id": 4,
+        "body": "mercury"
+      },
+      {
+        "graha_id": 5,
+        "body": "jupiter"
+      },
+      {
+        "graha_id": 6,
+        "body": "venus"
+      },
+      {
+        "graha_id": 7,
+        "body": "saturn"
+      },
+      {
+        "graha_id": 8,
+        "body": "lunar_node"
+      },
+      {
+        "graha_id": 9,
+        "opposite_of": 8
+      }
+    ],
+    "ascendant": true,
+    "degrees_to_arcseconds": "round_nearest"
+  },
+  "rule_bindings": {
+    "sidereal_longitude": "AYAN-001",
+    "rasi": "RASI-001",
+    "rasi_offset": "RASI-002",
+    "nakshatra": "NAKHAT-001",
+    "pada": "PADA-001",
+    "nakshatra_lord": "NAKHAT-002",
+    "house_of_rasi": "BHAVA-001",
+    "rasi_of_house": "BHAVA-002",
+    "tithi": "TITHI-001",
+    "paksha": "TITHI-002",
+    "paksha_tithi": "TITHI-003",
+    "yoga": "YOGA-001",
+    "karana_slot": "KARANA-001",
+    "karana": "KARANA-002",
+    "hora": "HORA-001",
+    "hora_lord": "HORA-002"
+  },
+  "unit_terminology": {
+    "rasi_index": "rasi",
+    "nakshatra_index": "nakshatra",
+    "graha_id": "graha",
+    "tithi_index": "tithi",
+    "paksha_index": "paksha",
+    "yoga_index": "yoga",
+    "karana_id": "karana",
+    "weekday_sunday_1": "weekday"
+  },
+  "boundary_warning_arcseconds": 2,
+  "supported_range": {
+    "date_min": "1900-01-01",
+    "date_max": "2100-12-31",
+    "latitude_min": -66.0,
+    "latitude_max": 66.0,
+    "longitude_min": -180.0,
+    "longitude_max": 180.0
+  },
+  "conventions_en": [
+    "Lahiri (Chitrapaksha) ayanamsa per SRC-002 §1.3.13; Swiss Ephemeris SIDM_LAHIRI is used, true (with nutation) value.",
+    "Sidereal longitude = AYAN-001(tropical, ayanamsa) on integer arcseconds; each input rounded to the nearest arcsecond.",
+    "Houses are whole-sign from the ascendant rasi (BHAVA-001), as in SRC-002 §1.3.3.",
+    "Ketu = Rahu + 180° exactly (integer arcseconds).",
+    "Lunar node default: mean node. SRC-002 Chapter 1 does not specify mean/true — implementation default, configurable.",
+    "Sunrise default: upper limb with standard refraction (Swiss Ephemeris default). SRC-002 does not define sunrise — implementation default, configurable.",
+    "Weekday and Hora are counted from the most recent local sunrise (day runs sunrise to next sunrise).",
+    "Tithi, Yoga and Karana are evaluated at the birth moment, not at sunrise."
+  ],
+  "limitations_my": [
+    "P.V.R. Narasimha Rao (2000) ကျမ်း အခန်း ၁ မှ စည်းမျဉ်း ၁၆ ခုကိုသာ အသုံးပြုထားသော သုတေသနမူကြမ်း ဖြစ်သည်။",
+    "ဗေဒင်ပညာရှင်၏ အတည်ပြုချက် မရရှိသေးပါ။",
+    "မြန်မာ့ရိုးရာ တွက်နည်း သို့မဟုတ် ဆန်းကျမ်း တွက်နည်း မဟုတ်ပါ။",
+    "ဟောကိန်း သို့မဟုတ် အဓိပ္ပာယ်ဖွင့်ဆိုချက် မပါဝင်ပါ။",
+    "မြန်မာဝေါဟာရများသည် အဆိုပြုထားချက်သာ ဖြစ်ပြီး ပညာရှင် အတည်ပြုချက် မရှိသေးပါ။",
+    "ဒသာ နှင့် နဝင်္သ (D-9) မပါဝင်သေးပါ။"
+  ],
+  "limitations_en": [
+    "Research draft: only the 16 Chapter-1 rules of SRC-002 (Rao 2000). Not validated by a practising astrologer.",
+    "Not a Traditional Burmese or Sann method.",
+    "No predictions or interpretations.",
+    "Burmese labels are proposed terminology, not expert-validated.",
+    "Vimsottari Dasa and D-9 Navamsa are not implemented."
+  ]
+}

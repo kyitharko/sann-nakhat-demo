@@ -1,0 +1,18 @@
+{
+  "profile_id": "sann",
+  "version": "0.1.0",
+  "status": "awaiting_sources",
+  "calculation_enabled": false,
+  "name_my": "ဆန်း (Sann)",
+  "name_en": "Sann",
+  "status_my": "ကိုးကားကျမ်း စောင့်ဆိုင်းဆဲ",
+  "status_en": "Awaiting reference material",
+  "limitations_my": [
+    "စိတ်ချရသော ဆန်းကျမ်း ကိုးကားချက် မရရှိသေးသဖြင့် တွက်ချက်မှု မပါဝင်ပါ။",
+    "ဝေဒ တွက်နည်းဖြင့် အစားထိုး၍ မတွက်ပါ။"
+  ],
+  "limitations_en": [
+    "No verified Sann source yet (candidate SRC-003 unverified).",
+    "Vedic rules are never substituted."
+  ]
+}

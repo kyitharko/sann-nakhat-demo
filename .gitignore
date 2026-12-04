@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+# Swiss Ephemeris data files are licensed separately; never commit them
+*.se1
+ephe/
+# copyrighted source books / full extracted texts must not enter the repository
+*.pdf
+*_extracted.md
+
+# private originals (contain private Drive file IDs) — never publish
+private/

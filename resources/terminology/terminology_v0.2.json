@@ -1,0 +1,898 @@
+{
+  "version": "0.2.0",
+  "status": "draft",
+  "source_id": "SRC-002",
+  "source_sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+  "locale_note": "English and romanized Sanskrit follow source; Burmese labels are proposed UI terminology, not expert-validated translations. null means pending. Numeric IDs are internal and stable within this pack.",
+  "groups": {
+    "graha": {
+      "section": "1.3.1",
+      "printed_pages": [
+        5
+      ],
+      "pdf_pages": [
+        17
+      ],
+      "entries": [
+        {
+          "id": 1,
+          "source_label": "Sun",
+          "my": "နေ",
+          "kind": "luminary"
+        },
+        {
+          "id": 2,
+          "source_label": "Moon",
+          "my": "လ",
+          "kind": "luminary"
+        },
+        {
+          "id": 3,
+          "source_label": "Mars",
+          "my": "အင်္ဂါ",
+          "kind": "planet"
+        },
+        {
+          "id": 4,
+          "source_label": "Mercury",
+          "my": "ဗုဒ္ဓဟူး",
+          "kind": "planet"
+        },
+        {
+          "id": 5,
+          "source_label": "Jupiter",
+          "my": "ကြာသပတေး",
+          "kind": "planet"
+        },
+        {
+          "id": 6,
+          "source_label": "Venus",
+          "my": "သောကြာ",
+          "kind": "planet"
+        },
+        {
+          "id": 7,
+          "source_label": "Saturn",
+          "my": "စနေ",
+          "kind": "planet"
+        },
+        {
+          "id": 8,
+          "source_label": "Rahu",
+          "my": "ရာဟု",
+          "kind": "lunar_node"
+        },
+        {
+          "id": 9,
+          "source_label": "Ketu",
+          "my": "ကိတ်",
+          "kind": "lunar_node"
+        }
+      ]
+    },
+    "rasi": {
+      "section": "1.3.2 Table 1",
+      "printed_pages": [
+        6
+      ],
+      "pdf_pages": [
+        18
+      ],
+      "entries": [
+        {
+          "id": 1,
+          "source_label": "Aries",
+          "my": "မိဿ",
+          "sanskrit": "Mesha",
+          "symbol": "Ar"
+        },
+        {
+          "id": 2,
+          "source_label": "Taurus",
+          "my": "ပြိဿ",
+          "sanskrit": "Vrishabha/Vrisha",
+          "symbol": "Ta"
+        },
+        {
+          "id": 3,
+          "source_label": "Gemini",
+          "my": "မေထုန်",
+          "sanskrit": "Mithuna",
+          "symbol": "Ge"
+        },
+        {
+          "id": 4,
+          "source_label": "Cancer",
+          "my": "ကရကဋ်",
+          "sanskrit": "Karkataka/Karka",
+          "symbol": "Cn"
+        },
+        {
+          "id": 5,
+          "source_label": "Leo",
+          "my": "သိဟ်",
+          "sanskrit": "Simha",
+          "symbol": "Le"
+        },
+        {
+          "id": 6,
+          "source_label": "Virgo",
+          "my": "ကန်",
+          "sanskrit": "Kanya",
+          "symbol": "Vi"
+        },
+        {
+          "id": 7,
+          "source_label": "Libra",
+          "my": "တူ",
+          "sanskrit": "Thula",
+          "symbol": "Li"
+        },
+        {
+          "id": 8,
+          "source_label": "Scorpio",
+          "my": "ဗြိစ္ဆာ",
+          "sanskrit": "Vrischika",
+          "symbol": "Sc"
+        },
+        {
+          "id": 9,
+          "source_label": "Sagittarius",
+          "my": "ဓနု",
+          "sanskrit": "Dhanus",
+          "symbol": "Sg"
+        },
+        {
+          "id": 10,
+          "source_label": "Capricorn",
+          "my": "မကာရ",
+          "sanskrit": "Makara",
+          "symbol": "Cp"
+        },
+        {
+          "id": 11,
+          "source_label": "Aquarius",
+          "my": "ကုမ်",
+          "sanskrit": "Kumbha",
+          "symbol": "Aq"
+        },
+        {
+          "id": 12,
+          "source_label": "Pisces",
+          "my": "မိန်",
+          "sanskrit": "Meena",
+          "symbol": "Pi"
+        }
+      ]
+    },
+    "nakshatra": {
+      "section": "1.3.6 Table 2",
+      "printed_pages": [
+        10,
+        11
+      ],
+      "pdf_pages": [
+        22,
+        23
+      ],
+      "entries": [
+        {
+          "id": 1,
+          "source_label": "Aswini",
+          "my": null
+        },
+        {
+          "id": 2,
+          "source_label": "Bharani",
+          "my": null
+        },
+        {
+          "id": 3,
+          "source_label": "Krittika",
+          "my": null
+        },
+        {
+          "id": 4,
+          "source_label": "Rohini",
+          "my": null
+        },
+        {
+          "id": 5,
+          "source_label": "Mrigasira",
+          "my": null
+        },
+        {
+          "id": 6,
+          "source_label": "Aardra",
+          "my": null
+        },
+        {
+          "id": 7,
+          "source_label": "Punarvasu",
+          "my": null
+        },
+        {
+          "id": 8,
+          "source_label": "Pushyami",
+          "my": null
+        },
+        {
+          "id": 9,
+          "source_label": "Aasresha",
+          "my": null
+        },
+        {
+          "id": 10,
+          "source_label": "Makha",
+          "my": null
+        },
+        {
+          "id": 11,
+          "source_label": "Poorva Phalguni",
+          "my": null
+        },
+        {
+          "id": 12,
+          "source_label": "Uttara Phalguni",
+          "my": null
+        },
+        {
+          "id": 13,
+          "source_label": "Hasta",
+          "my": null
+        },
+        {
+          "id": 14,
+          "source_label": "Chitra",
+          "my": null
+        },
+        {
+          "id": 15,
+          "source_label": "Swaati",
+          "my": null
+        },
+        {
+          "id": 16,
+          "source_label": "Visaakha",
+          "my": null
+        },
+        {
+          "id": 17,
+          "source_label": "Anooraadha",
+          "my": null
+        },
+        {
+          "id": 18,
+          "source_label": "Jyeshtha",
+          "my": null
+        },
+        {
+          "id": 19,
+          "source_label": "Moola",
+          "my": null
+        },
+        {
+          "id": 20,
+          "source_label": "Poorvaashaadha",
+          "my": null
+        },
+        {
+          "id": 21,
+          "source_label": "Uttaraashaadha",
+          "my": null
+        },
+        {
+          "id": 22,
+          "source_label": "Sravanam",
+          "my": null
+        },
+        {
+          "id": 23,
+          "source_label": "Dhanishtha",
+          "my": null
+        },
+        {
+          "id": 24,
+          "source_label": "Satabhishak",
+          "my": null
+        },
+        {
+          "id": 25,
+          "source_label": "Poorvaabhaadra",
+          "my": null
+        },
+        {
+          "id": 26,
+          "source_label": "Uttaraabhaadra",
+          "my": null
+        },
+        {
+          "id": 27,
+          "source_label": "Revati",
+          "my": null
+        }
+      ]
+    },
+    "karana": {
+      "section": "1.3.10",
+      "printed_pages": [
+        17
+      ],
+      "pdf_pages": [
+        29
+      ],
+      "entries": [
+        {
+          "id": 1,
+          "source_label": "Bava",
+          "my": null
+        },
+        {
+          "id": 2,
+          "source_label": "Balava",
+          "my": null
+        },
+        {
+          "id": 3,
+          "source_label": "Kaulava",
+          "my": null
+        },
+        {
+          "id": 4,
+          "source_label": "Taitula",
+          "my": null
+        },
+        {
+          "id": 5,
+          "source_label": "Garija",
+          "my": null
+        },
+        {
+          "id": 6,
+          "source_label": "Vanija",
+          "my": null
+        },
+        {
+          "id": 7,
+          "source_label": "Vishti",
+          "my": null
+        },
+        {
+          "id": 8,
+          "source_label": "Sakuna",
+          "my": null
+        },
+        {
+          "id": 9,
+          "source_label": "Chatushpada",
+          "my": null
+        },
+        {
+          "id": 10,
+          "source_label": "Naga",
+          "my": null
+        },
+        {
+          "id": 11,
+          "source_label": "Kimstughna",
+          "my": null
+        }
+      ]
+    },
+    "yoga": {
+      "section": "1.3.9 Table 5",
+      "printed_pages": [
+        15,
+        16
+      ],
+      "pdf_pages": [
+        27,
+        28
+      ],
+      "entries": [
+        {
+          "id": 1,
+          "source_label": "Vishkambha",
+          "my": null
+        },
+        {
+          "id": 2,
+          "source_label": "Preeti",
+          "my": null
+        },
+        {
+          "id": 3,
+          "source_label": "Aayushmaan",
+          "my": null
+        },
+        {
+          "id": 4,
+          "source_label": "Saubhaagya",
+          "my": null
+        },
+        {
+          "id": 5,
+          "source_label": "Sobhana",
+          "my": null
+        },
+        {
+          "id": 6,
+          "source_label": "Atiganda",
+          "my": null
+        },
+        {
+          "id": 7,
+          "source_label": "Sukarman",
+          "my": null
+        },
+        {
+          "id": 8,
+          "source_label": "Dhriti",
+          "my": null
+        },
+        {
+          "id": 9,
+          "source_label": "Shoola",
+          "my": null
+        },
+        {
+          "id": 10,
+          "source_label": "Ganda",
+          "my": null
+        },
+        {
+          "id": 11,
+          "source_label": "Vriddhi",
+          "my": null
+        },
+        {
+          "id": 12,
+          "source_label": "Dhruva",
+          "my": null
+        },
+        {
+          "id": 13,
+          "source_label": "Vyaaghaata",
+          "my": null
+        },
+        {
+          "id": 14,
+          "source_label": "Harshana",
+          "my": null
+        },
+        {
+          "id": 15,
+          "source_label": "Vajra",
+          "my": null
+        },
+        {
+          "id": 16,
+          "source_label": "Siddhi",
+          "my": null
+        },
+        {
+          "id": 17,
+          "source_label": "Vyatipaata",
+          "my": null
+        },
+        {
+          "id": 18,
+          "source_label": "Variyan",
+          "my": null
+        },
+        {
+          "id": 19,
+          "source_label": "Parigha",
+          "my": null
+        },
+        {
+          "id": 20,
+          "source_label": "Shiva",
+          "my": null
+        },
+        {
+          "id": 21,
+          "source_label": "Siddha",
+          "my": null
+        },
+        {
+          "id": 22,
+          "source_label": "Saadhya",
+          "my": null
+        },
+        {
+          "id": 23,
+          "source_label": "Subha",
+          "my": null
+        },
+        {
+          "id": 24,
+          "source_label": "Sukla",
+          "my": null
+        },
+        {
+          "id": 25,
+          "source_label": "Brahma",
+          "my": null
+        },
+        {
+          "id": 26,
+          "source_label": "Indra",
+          "my": null
+        },
+        {
+          "id": 27,
+          "source_label": "Vaidhriti",
+          "my": null
+        }
+      ]
+    },
+    "tithi": {
+      "section": "1.3.8.1 Table 3",
+      "printed_pages": [
+        12,
+        13
+      ],
+      "pdf_pages": [
+        24,
+        25
+      ],
+      "entries": [
+        {
+          "id": 1,
+          "source_label": "Pratipat/Pratipada/Padyami",
+          "my": null
+        },
+        {
+          "id": 2,
+          "source_label": "Dwitiya/Vidiya",
+          "my": null
+        },
+        {
+          "id": 3,
+          "source_label": "Tritiya/Tadiya",
+          "my": null
+        },
+        {
+          "id": 4,
+          "source_label": "Chaturthi/Chaviti/Chauth",
+          "my": null
+        },
+        {
+          "id": 5,
+          "source_label": "Panchami",
+          "my": null
+        },
+        {
+          "id": 6,
+          "source_label": "Shashti",
+          "my": null
+        },
+        {
+          "id": 7,
+          "source_label": "Saptami",
+          "my": null
+        },
+        {
+          "id": 8,
+          "source_label": "Ashtami",
+          "my": null
+        },
+        {
+          "id": 9,
+          "source_label": "Navami",
+          "my": null
+        },
+        {
+          "id": 10,
+          "source_label": "Dasami",
+          "my": null
+        },
+        {
+          "id": 11,
+          "source_label": "Ekadasi",
+          "my": null
+        },
+        {
+          "id": 12,
+          "source_label": "Dwadasi",
+          "my": null
+        },
+        {
+          "id": 13,
+          "source_label": "Trayodasi",
+          "my": null
+        },
+        {
+          "id": 14,
+          "source_label": "Chaturdasi",
+          "my": null
+        },
+        {
+          "id": 15,
+          "source_label": "Paurnami/Paurnimasya/Poornima",
+          "my": null
+        },
+        {
+          "id": 16,
+          "source_label": "Pratipat/Pratipada/Padyami",
+          "my": null
+        },
+        {
+          "id": 17,
+          "source_label": "Dwitiya/Vidiya",
+          "my": null
+        },
+        {
+          "id": 18,
+          "source_label": "Tritiya/Tadiya",
+          "my": null
+        },
+        {
+          "id": 19,
+          "source_label": "Chaturthi/Chaviti/Chauth",
+          "my": null
+        },
+        {
+          "id": 20,
+          "source_label": "Panchami",
+          "my": null
+        },
+        {
+          "id": 21,
+          "source_label": "Shashti",
+          "my": null
+        },
+        {
+          "id": 22,
+          "source_label": "Saptami",
+          "my": null
+        },
+        {
+          "id": 23,
+          "source_label": "Ashtami",
+          "my": null
+        },
+        {
+          "id": 24,
+          "source_label": "Navami",
+          "my": null
+        },
+        {
+          "id": 25,
+          "source_label": "Dasami",
+          "my": null
+        },
+        {
+          "id": 26,
+          "source_label": "Ekadasi",
+          "my": null
+        },
+        {
+          "id": 27,
+          "source_label": "Dwadasi",
+          "my": null
+        },
+        {
+          "id": 28,
+          "source_label": "Trayodasi",
+          "my": null
+        },
+        {
+          "id": 29,
+          "source_label": "Chaturdasi",
+          "my": null
+        },
+        {
+          "id": 30,
+          "source_label": "Amavasya",
+          "my": null
+        }
+      ]
+    },
+    "paksha": {
+      "section": "1.3.8.1",
+      "printed_pages": [
+        13
+      ],
+      "pdf_pages": [
+        25
+      ],
+      "entries": [
+        {
+          "id": 1,
+          "source_label": "Sukla/Suddha",
+          "my": "လဆန်းပိုင်း"
+        },
+        {
+          "id": 2,
+          "source_label": "Krishna/Bahula",
+          "my": "လဆုတ်ပိုင်း"
+        }
+      ]
+    },
+    "weekday": {
+      "section": "1.3.11",
+      "printed_pages": [
+        17
+      ],
+      "pdf_pages": [
+        29
+      ],
+      "entries": [
+        {
+          "id": 1,
+          "source_label": "Sunday",
+          "my": "တနင်္ဂနွေ"
+        },
+        {
+          "id": 2,
+          "source_label": "Monday",
+          "my": "တနင်္လာ"
+        },
+        {
+          "id": 3,
+          "source_label": "Tuesday",
+          "my": "အင်္ဂါ"
+        },
+        {
+          "id": 4,
+          "source_label": "Wednesday",
+          "my": "ဗုဒ္ဓဟူး"
+        },
+        {
+          "id": 5,
+          "source_label": "Thursday",
+          "my": "ကြာသပတေး"
+        },
+        {
+          "id": 6,
+          "source_label": "Friday",
+          "my": "သောကြာ"
+        },
+        {
+          "id": 7,
+          "source_label": "Saturday",
+          "my": "စနေ"
+        }
+      ]
+    },
+    "terms": {
+      "section": "1.3.1–1.4",
+      "printed_pages": [
+        5,
+        6,
+        7,
+        8,
+        10,
+        12,
+        17,
+        18,
+        19
+      ],
+      "pdf_pages": [
+        17,
+        18,
+        19,
+        20,
+        22,
+        24,
+        29,
+        30,
+        31
+      ],
+      "entries": [
+        {
+          "id": 1,
+          "source_label": "Graha",
+          "my": "ဂြိုဟ်"
+        },
+        {
+          "id": 2,
+          "source_label": "Rasi",
+          "my": "ရာသီ"
+        },
+        {
+          "id": 3,
+          "source_label": "Bhava",
+          "my": "ဘာဝ"
+        },
+        {
+          "id": 4,
+          "source_label": "Chakra",
+          "my": "ဇာတာခွင်"
+        },
+        {
+          "id": 5,
+          "source_label": "Varga chakra",
+          "my": null
+        },
+        {
+          "id": 6,
+          "source_label": "Lagna",
+          "my": "လဂ်"
+        },
+        {
+          "id": 7,
+          "source_label": "Nakshatra",
+          "my": "နက္ခတ်"
+        },
+        {
+          "id": 8,
+          "source_label": "Pada",
+          "my": "ပါဒ်"
+        },
+        {
+          "id": 9,
+          "source_label": "Tithi",
+          "my": "တိထီ"
+        },
+        {
+          "id": 10,
+          "source_label": "Yoga",
+          "my": "ယောဂ"
+        },
+        {
+          "id": 11,
+          "source_label": "Karana",
+          "my": "ကရဏ"
+        },
+        {
+          "id": 12,
+          "source_label": "Hora",
+          "my": "ဟောရာ"
+        },
+        {
+          "id": 13,
+          "source_label": "Panchaanga",
+          "my": "ပဉ္စာင်္ဂ"
+        },
+        {
+          "id": 14,
+          "source_label": "Ayanamsa",
+          "my": "အယနံသ"
+        },
+        {
+          "id": 15,
+          "source_label": "Dasa",
+          "my": "ဒသာ"
+        },
+        {
+          "id": 16,
+          "source_label": "Mahadasa",
+          "my": "မဟာဒသာ"
+        },
+        {
+          "id": 17,
+          "source_label": "Antardasa",
+          "my": "အန္တရဒသာ"
+        },
+        {
+          "id": 18,
+          "source_label": "Pratyantardasa",
+          "my": null
+        },
+        {
+          "id": 19,
+          "source_label": "Upagraha",
+          "my": null
+        },
+        {
+          "id": 20,
+          "source_label": "Sphuta",
+          "my": null
+        },
+        {
+          "id": 21,
+          "source_label": "Sayana",
+          "my": null
+        },
+        {
+          "id": 22,
+          "source_label": "Nirayana",
+          "my": null
+        }
+      ]
+    }
+  }
+}

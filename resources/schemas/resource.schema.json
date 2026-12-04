@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "edition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "filename": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "pdf_pages": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "nonempty_text_pages": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "empty_text_pages": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "extraction_file": {
+            "type": "string",
+            "minLength": 1
+          },
+          "extraction_status": {
+            "enum": [
+              "raw_unverified",
+              "reviewed"
+            ]
+          },
+          "rights_status": {
+            "type": "string",
+            "minLength": 1
+          },
+          "drive_file_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "source_id",
+          "title",
+          "edition",
+          "filename",
+          "sha256",
+          "pdf_pages",
+          "nonempty_text_pages",
+          "empty_text_pages",
+          "extraction_file",
+          "extraction_status",
+          "rights_status",
+          "drive_file_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "excluded": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "candidate_registry": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "sources",
+    "excluded",
+    "candidate_registry"
+  ],
+  "additionalProperties": false
+}

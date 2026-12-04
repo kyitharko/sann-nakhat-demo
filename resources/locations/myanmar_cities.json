@@ -1,0 +1,95 @@
+{
+  "version": "0.1.0",
+  "default_timezone": "Asia/Yangon",
+  "note_en": "Approximate city-centre coordinates (about ±0.01°). Verify for precise work; manual entry is always available.",
+  "locations": [
+    {
+      "id": "yangon",
+      "name_my": "ရန်ကုန်",
+      "name_en": "Yangon",
+      "lat": 16.8409,
+      "lon": 96.1735,
+      "tz": "Asia/Yangon"
+    },
+    {
+      "id": "mandalay",
+      "name_my": "မန္တလေး",
+      "name_en": "Mandalay",
+      "lat": 21.9588,
+      "lon": 96.0891,
+      "tz": "Asia/Yangon"
+    },
+    {
+      "id": "naypyidaw",
+      "name_my": "နေပြည်တော်",
+      "name_en": "Naypyidaw",
+      "lat": 19.7633,
+      "lon": 96.0785,
+      "tz": "Asia/Yangon"
+    },
+    {
+      "id": "mawlamyine",
+      "name_my": "မော်လမြိုင်",
+      "name_en": "Mawlamyine",
+      "lat": 16.4905,
+      "lon": 97.6283,
+      "tz": "Asia/Yangon"
+    },
+    {
+      "id": "bago",
+      "name_my": "ပဲခူး",
+      "name_en": "Bago",
+      "lat": 17.3352,
+      "lon": 96.4814,
+      "tz": "Asia/Yangon"
+    },
+    {
+      "id": "taunggyi",
+      "name_my": "တောင်ကြီး",
+      "name_en": "Taunggyi",
+      "lat": 20.7892,
+      "lon": 97.0378,
+      "tz": "Asia/Yangon"
+    },
+    {
+      "id": "pathein",
+      "name_my": "ပုသိမ်",
+      "name_en": "Pathein",
+      "lat": 16.7792,
+      "lon": 94.7321,
+      "tz": "Asia/Yangon"
+    },
+    {
+      "id": "sittwe",
+      "name_my": "စစ်တွေ",
+      "name_en": "Sittwe",
+      "lat": 20.1462,
+      "lon": 92.8983,
+      "tz": "Asia/Yangon"
+    },
+    {
+      "id": "myitkyina",
+      "name_my": "မြစ်ကြီးနား",
+      "name_en": "Myitkyina",
+      "lat": 25.3833,
+      "lon": 97.3964,
+      "tz": "Asia/Yangon"
+    },
+    {
+      "id": "monywa",
+      "name_my": "မုံရွာ",
+      "name_en": "Monywa",
+      "lat": 22.1086,
+      "lon": 95.1358,
+      "tz": "Asia/Yangon"
+    },
+    {
+      "id": "magway",
+      "name_my": "မကွေး",
+      "name_en": "Magway",
+      "lat": 20.1496,
+      "lon": 94.9325,
+      "tz": "Asia/Yangon"
+    }
+  ]
+}

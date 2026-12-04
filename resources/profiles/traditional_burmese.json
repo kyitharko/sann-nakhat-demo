@@ -1,0 +1,18 @@
+{
+  "profile_id": "traditional_burmese",
+  "version": "0.1.0",
+  "status": "not_implemented",
+  "calculation_enabled": false,
+  "name_my": "မြန်မာ့ရိုးရာ (Traditional Burmese)",
+  "name_en": "Traditional Burmese",
+  "status_my": "မထည့်သွင်းရသေးပါ",
+  "status_en": "Not implemented",
+  "limitations_my": [
+    "မြန်မာ့ရိုးရာ နက္ခတ်ဗေဒ တွက်နည်း (ဥပမာ Thandeikhta) ကို စိစစ်ပြီး စည်းမျဉ်းအဖြစ် မထည့်သွင်းရသေးပါ။",
+    "ဝေဒ တွက်နည်းဖြင့် အစားထိုး၍ မတွက်ပါ။"
+  ],
+  "limitations_en": [
+    "SRC-001 (Gislén & Eade 2014) is under review; it contains known printed arithmetic discrepancies.",
+    "Vedic rules are never substituted."
+  ]
+}

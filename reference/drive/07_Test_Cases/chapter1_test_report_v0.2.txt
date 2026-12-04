@@ -1,0 +1,19 @@
+946/946 PASS | 16 rules | 919 calculation fixtures | 11 invalid inputs | 2 resource changes | 5 malformed packs | 9 terminology ID checks
+RASI-001: 8 PASS
+NAKHAT-001: 4 PASS
+PADA-001: 6 PASS
+TITHI-001: 9 PASS
+YOGA-001: 9 PASS
+RASI-002: 3 PASS
+BHAVA-001: 150 PASS
+BHAVA-002: 144 PASS
+KARANA-002: 60 PASS
+KARANA-001: 121 PASS
+HORA-002: 169 PASS
+HORA-001: 145 PASS
+AYAN-001: 4 PASS
+NAKHAT-002: 27 PASS
+TITHI-002: 30 PASS
+TITHI-003: 30 PASS
+Pack canonical SHA256: 6dff0a1fce54d126410b2ffbf5620594875f698cfe671719ca99412f79c8fde5
+Draft research only; no astronomical provider or expert validation.

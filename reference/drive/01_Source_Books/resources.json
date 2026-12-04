@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1.0",
+  "sources": [
+    {
+      "source_id": "SRC-001",
+      "title": "Burmese Shadow Calculations",
+      "edition": "2014 version of record",
+      "filename": "2014JAHH...17..258G.pdf",
+      "sha256": "698b5134b1a26c8ad49570a0be5cbb96727b3ba23cd06a805c8f5547a515d983",
+      "pdf_pages": 11,
+      "nonempty_text_pages": 11,
+      "empty_text_pages": [],
+      "extraction_file": "SRC-001_extracted.md",
+      "extraction_status": "raw_unverified",
+      "rights_status": "private_research_only_pending_review",
+      "drive_file_id": "REDACTED-PRIVATE-DRIVE-ID"
+    },
+    {
+      "source_id": "SRC-002",
+      "title": "Vedic Astrology: An Integrated Approach",
+      "edition": "2000 edition; 2010 author note",
+      "filename": "vedic_astro_textbook.pdf",
+      "sha256": "1cafa828f34764ed5e85816882df2e8f0bc014c5c57ccdb27169416e117fd4db",
+      "pdf_pages": 515,
+      "nonempty_text_pages": 512,
+      "empty_text_pages": [
+        6,
+        324,
+        428
+      ],
+      "extraction_file": "SRC-002_extracted.md",
+      "extraction_status": "raw_unverified",
+      "rights_status": "private_research_only_pending_review",
+      "drive_file_id": "REDACTED-PRIVATE-DRIVE-ID"
+    }
+  ],
+  "excluded": [
+    "001304.pdf: Pali prosody"
+  ],
+  "candidate_registry": "../source_registry.md"
+}

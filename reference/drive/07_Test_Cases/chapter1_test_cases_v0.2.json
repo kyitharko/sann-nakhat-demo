@@ -1,0 +1,8105 @@
+[
+  {
+    "rule_id": "RASI-001",
+    "inputs": {
+      "longitude": 0
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "RASI-001",
+    "inputs": {
+      "longitude": 107999
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "RASI-001",
+    "inputs": {
+      "longitude": 108000
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "RASI-001",
+    "inputs": {
+      "longitude": 1295999
+    },
+    "expected": 12,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "RASI-001",
+    "inputs": {
+      "longitude": 797820
+    },
+    "expected": 8,
+    "origin": "SRC-002 p6 example"
+  },
+  {
+    "rule_id": "NAKHAT-001",
+    "inputs": {
+      "longitude": 0
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "NAKHAT-001",
+    "inputs": {
+      "longitude": 47999
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "NAKHAT-001",
+    "inputs": {
+      "longitude": 48000
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "NAKHAT-001",
+    "inputs": {
+      "longitude": 1295999
+    },
+    "expected": 27,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "PADA-001",
+    "inputs": {
+      "longitude": 0
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "PADA-001",
+    "inputs": {
+      "longitude": 11999
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "PADA-001",
+    "inputs": {
+      "longitude": 12000
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "PADA-001",
+    "inputs": {
+      "longitude": 47999
+    },
+    "expected": 4,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "PADA-001",
+    "inputs": {
+      "longitude": 48000
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "PADA-001",
+    "inputs": {
+      "longitude": 1295999
+    },
+    "expected": 4,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-001",
+    "inputs": {
+      "moon": 303120,
+      "sun": 819960
+    },
+    "expected": 19,
+    "origin": "SRC-002 printed p14 example 2"
+  },
+  {
+    "rule_id": "YOGA-001",
+    "inputs": {
+      "sun": 1057800,
+      "moon": 710400
+    },
+    "expected": 10,
+    "origin": "SRC-002 printed pp16–17 example 3"
+  },
+  {
+    "rule_id": "TITHI-001",
+    "inputs": {
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "YOGA-001",
+    "inputs": {
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-001",
+    "inputs": {
+      "moon": 43199,
+      "sun": 0
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "YOGA-001",
+    "inputs": {
+      "moon": 43199,
+      "sun": 0
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-001",
+    "inputs": {
+      "moon": 43200,
+      "sun": 0
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "YOGA-001",
+    "inputs": {
+      "moon": 43200,
+      "sun": 0
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-001",
+    "inputs": {
+      "moon": 0,
+      "sun": 1
+    },
+    "expected": 30,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "YOGA-001",
+    "inputs": {
+      "moon": 0,
+      "sun": 1
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-001",
+    "inputs": {
+      "moon": 1295999,
+      "sun": 0
+    },
+    "expected": 30,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "YOGA-001",
+    "inputs": {
+      "moon": 1295999,
+      "sun": 0
+    },
+    "expected": 27,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-001",
+    "inputs": {
+      "moon": 648000,
+      "sun": 648000
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "YOGA-001",
+    "inputs": {
+      "moon": 648000,
+      "sun": 648000
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-001",
+    "inputs": {
+      "moon": 48000,
+      "sun": 0
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "YOGA-001",
+    "inputs": {
+      "moon": 48000,
+      "sun": 0
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "RASI-001",
+    "inputs": {
+      "longitude": 339540
+    },
+    "expected": 4,
+    "origin": "SRC-002 p7 exercise 1 / p20 answer"
+  },
+  {
+    "rule_id": "RASI-002",
+    "inputs": {
+      "longitude": 339540
+    },
+    "expected": 15540,
+    "origin": "SRC-002 p7 exercise 1 / p20 answer"
+  },
+  {
+    "rule_id": "RASI-001",
+    "inputs": {
+      "longitude": 603900
+    },
+    "expected": 6,
+    "origin": "SRC-002 p7 exercise 1 / p20 answer"
+  },
+  {
+    "rule_id": "RASI-002",
+    "inputs": {
+      "longitude": 603900
+    },
+    "expected": 63900,
+    "origin": "SRC-002 p7 exercise 1 / p20 answer"
+  },
+  {
+    "rule_id": "RASI-001",
+    "inputs": {
+      "longitude": 739860
+    },
+    "expected": 7,
+    "origin": "SRC-002 p7 exercise 1 / p20 answer"
+  },
+  {
+    "rule_id": "RASI-002",
+    "inputs": {
+      "longitude": 739860
+    },
+    "expected": 91860,
+    "origin": "SRC-002 p7 exercise 1 / p20 answer"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 1,
+      "reference_rasi": 4
+    },
+    "expected": 10,
+    "origin": "SRC-002 p7 exercise 2 / p20 answer"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 2,
+      "reference_rasi": 4
+    },
+    "expected": 11,
+    "origin": "SRC-002 p7 exercise 2 / p20 answer"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 10,
+      "reference_rasi": 4
+    },
+    "expected": 7,
+    "origin": "SRC-002 p7 exercise 2 / p20 answer"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 1,
+      "reference_rasi": 2
+    },
+    "expected": 12,
+    "origin": "SRC-002 p7 exercise 2 / p20 answer"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 2,
+      "reference_rasi": 2
+    },
+    "expected": 1,
+    "origin": "SRC-002 p7 exercise 2 / p20 answer"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 10,
+      "reference_rasi": 2
+    },
+    "expected": 9,
+    "origin": "SRC-002 p7 exercise 2 / p20 answer"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 1,
+      "reference_rasi": 1
+    },
+    "expected": 1,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 1,
+      "reference_rasi": 1
+    },
+    "expected": 1,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 2,
+      "reference_rasi": 1
+    },
+    "expected": 2,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 2,
+      "reference_rasi": 1
+    },
+    "expected": 2,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 3,
+      "reference_rasi": 1
+    },
+    "expected": 3,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 3,
+      "reference_rasi": 1
+    },
+    "expected": 3,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 4,
+      "reference_rasi": 1
+    },
+    "expected": 4,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 4,
+      "reference_rasi": 1
+    },
+    "expected": 4,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 5,
+      "reference_rasi": 1
+    },
+    "expected": 5,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 5,
+      "reference_rasi": 1
+    },
+    "expected": 5,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 6,
+      "reference_rasi": 1
+    },
+    "expected": 6,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 6,
+      "reference_rasi": 1
+    },
+    "expected": 6,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 7,
+      "reference_rasi": 1
+    },
+    "expected": 7,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 7,
+      "reference_rasi": 1
+    },
+    "expected": 7,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 8,
+      "reference_rasi": 1
+    },
+    "expected": 8,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 8,
+      "reference_rasi": 1
+    },
+    "expected": 8,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 9,
+      "reference_rasi": 1
+    },
+    "expected": 9,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 9,
+      "reference_rasi": 1
+    },
+    "expected": 9,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 10,
+      "reference_rasi": 1
+    },
+    "expected": 10,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 10,
+      "reference_rasi": 1
+    },
+    "expected": 10,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 11,
+      "reference_rasi": 1
+    },
+    "expected": 11,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 11,
+      "reference_rasi": 1
+    },
+    "expected": 11,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 12,
+      "reference_rasi": 1
+    },
+    "expected": 12,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 12,
+      "reference_rasi": 1
+    },
+    "expected": 12,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 1,
+      "reference_rasi": 2
+    },
+    "expected": 2,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 2,
+      "reference_rasi": 2
+    },
+    "expected": 1,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 2,
+      "reference_rasi": 2
+    },
+    "expected": 3,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 3,
+      "reference_rasi": 2
+    },
+    "expected": 2,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 3,
+      "reference_rasi": 2
+    },
+    "expected": 4,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 4,
+      "reference_rasi": 2
+    },
+    "expected": 3,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 4,
+      "reference_rasi": 2
+    },
+    "expected": 5,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 5,
+      "reference_rasi": 2
+    },
+    "expected": 4,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 5,
+      "reference_rasi": 2
+    },
+    "expected": 6,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 6,
+      "reference_rasi": 2
+    },
+    "expected": 5,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 6,
+      "reference_rasi": 2
+    },
+    "expected": 7,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 7,
+      "reference_rasi": 2
+    },
+    "expected": 6,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 7,
+      "reference_rasi": 2
+    },
+    "expected": 8,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 8,
+      "reference_rasi": 2
+    },
+    "expected": 7,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 8,
+      "reference_rasi": 2
+    },
+    "expected": 9,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 9,
+      "reference_rasi": 2
+    },
+    "expected": 8,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 9,
+      "reference_rasi": 2
+    },
+    "expected": 10,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 10,
+      "reference_rasi": 2
+    },
+    "expected": 9,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 10,
+      "reference_rasi": 2
+    },
+    "expected": 11,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 11,
+      "reference_rasi": 2
+    },
+    "expected": 10,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 11,
+      "reference_rasi": 2
+    },
+    "expected": 12,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 12,
+      "reference_rasi": 2
+    },
+    "expected": 11,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 12,
+      "reference_rasi": 2
+    },
+    "expected": 1,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 1,
+      "reference_rasi": 2
+    },
+    "expected": 12,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 1,
+      "reference_rasi": 3
+    },
+    "expected": 3,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 3,
+      "reference_rasi": 3
+    },
+    "expected": 1,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 2,
+      "reference_rasi": 3
+    },
+    "expected": 4,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 4,
+      "reference_rasi": 3
+    },
+    "expected": 2,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 3,
+      "reference_rasi": 3
+    },
+    "expected": 5,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 5,
+      "reference_rasi": 3
+    },
+    "expected": 3,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 4,
+      "reference_rasi": 3
+    },
+    "expected": 6,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 6,
+      "reference_rasi": 3
+    },
+    "expected": 4,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 5,
+      "reference_rasi": 3
+    },
+    "expected": 7,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 7,
+      "reference_rasi": 3
+    },
+    "expected": 5,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 6,
+      "reference_rasi": 3
+    },
+    "expected": 8,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 8,
+      "reference_rasi": 3
+    },
+    "expected": 6,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 7,
+      "reference_rasi": 3
+    },
+    "expected": 9,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 9,
+      "reference_rasi": 3
+    },
+    "expected": 7,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 8,
+      "reference_rasi": 3
+    },
+    "expected": 10,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 10,
+      "reference_rasi": 3
+    },
+    "expected": 8,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 9,
+      "reference_rasi": 3
+    },
+    "expected": 11,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 11,
+      "reference_rasi": 3
+    },
+    "expected": 9,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 10,
+      "reference_rasi": 3
+    },
+    "expected": 12,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 12,
+      "reference_rasi": 3
+    },
+    "expected": 10,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 11,
+      "reference_rasi": 3
+    },
+    "expected": 1,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 1,
+      "reference_rasi": 3
+    },
+    "expected": 11,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 12,
+      "reference_rasi": 3
+    },
+    "expected": 2,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 2,
+      "reference_rasi": 3
+    },
+    "expected": 12,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 1,
+      "reference_rasi": 4
+    },
+    "expected": 4,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 4,
+      "reference_rasi": 4
+    },
+    "expected": 1,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 2,
+      "reference_rasi": 4
+    },
+    "expected": 5,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 5,
+      "reference_rasi": 4
+    },
+    "expected": 2,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 3,
+      "reference_rasi": 4
+    },
+    "expected": 6,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 6,
+      "reference_rasi": 4
+    },
+    "expected": 3,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 4,
+      "reference_rasi": 4
+    },
+    "expected": 7,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 7,
+      "reference_rasi": 4
+    },
+    "expected": 4,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 5,
+      "reference_rasi": 4
+    },
+    "expected": 8,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 8,
+      "reference_rasi": 4
+    },
+    "expected": 5,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 6,
+      "reference_rasi": 4
+    },
+    "expected": 9,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 9,
+      "reference_rasi": 4
+    },
+    "expected": 6,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 7,
+      "reference_rasi": 4
+    },
+    "expected": 10,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 10,
+      "reference_rasi": 4
+    },
+    "expected": 7,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 8,
+      "reference_rasi": 4
+    },
+    "expected": 11,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 11,
+      "reference_rasi": 4
+    },
+    "expected": 8,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 9,
+      "reference_rasi": 4
+    },
+    "expected": 12,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 12,
+      "reference_rasi": 4
+    },
+    "expected": 9,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 10,
+      "reference_rasi": 4
+    },
+    "expected": 1,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 1,
+      "reference_rasi": 4
+    },
+    "expected": 10,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 11,
+      "reference_rasi": 4
+    },
+    "expected": 2,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 2,
+      "reference_rasi": 4
+    },
+    "expected": 11,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 12,
+      "reference_rasi": 4
+    },
+    "expected": 3,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 3,
+      "reference_rasi": 4
+    },
+    "expected": 12,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 1,
+      "reference_rasi": 5
+    },
+    "expected": 5,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 5,
+      "reference_rasi": 5
+    },
+    "expected": 1,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 2,
+      "reference_rasi": 5
+    },
+    "expected": 6,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 6,
+      "reference_rasi": 5
+    },
+    "expected": 2,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 3,
+      "reference_rasi": 5
+    },
+    "expected": 7,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 7,
+      "reference_rasi": 5
+    },
+    "expected": 3,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 4,
+      "reference_rasi": 5
+    },
+    "expected": 8,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 8,
+      "reference_rasi": 5
+    },
+    "expected": 4,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 5,
+      "reference_rasi": 5
+    },
+    "expected": 9,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 9,
+      "reference_rasi": 5
+    },
+    "expected": 5,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 6,
+      "reference_rasi": 5
+    },
+    "expected": 10,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 10,
+      "reference_rasi": 5
+    },
+    "expected": 6,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 7,
+      "reference_rasi": 5
+    },
+    "expected": 11,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 11,
+      "reference_rasi": 5
+    },
+    "expected": 7,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 8,
+      "reference_rasi": 5
+    },
+    "expected": 12,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 12,
+      "reference_rasi": 5
+    },
+    "expected": 8,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 9,
+      "reference_rasi": 5
+    },
+    "expected": 1,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 1,
+      "reference_rasi": 5
+    },
+    "expected": 9,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 10,
+      "reference_rasi": 5
+    },
+    "expected": 2,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 2,
+      "reference_rasi": 5
+    },
+    "expected": 10,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 11,
+      "reference_rasi": 5
+    },
+    "expected": 3,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 3,
+      "reference_rasi": 5
+    },
+    "expected": 11,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 12,
+      "reference_rasi": 5
+    },
+    "expected": 4,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 4,
+      "reference_rasi": 5
+    },
+    "expected": 12,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 1,
+      "reference_rasi": 6
+    },
+    "expected": 6,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 6,
+      "reference_rasi": 6
+    },
+    "expected": 1,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 2,
+      "reference_rasi": 6
+    },
+    "expected": 7,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 7,
+      "reference_rasi": 6
+    },
+    "expected": 2,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 3,
+      "reference_rasi": 6
+    },
+    "expected": 8,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 8,
+      "reference_rasi": 6
+    },
+    "expected": 3,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 4,
+      "reference_rasi": 6
+    },
+    "expected": 9,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 9,
+      "reference_rasi": 6
+    },
+    "expected": 4,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 5,
+      "reference_rasi": 6
+    },
+    "expected": 10,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 10,
+      "reference_rasi": 6
+    },
+    "expected": 5,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 6,
+      "reference_rasi": 6
+    },
+    "expected": 11,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 11,
+      "reference_rasi": 6
+    },
+    "expected": 6,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 7,
+      "reference_rasi": 6
+    },
+    "expected": 12,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 12,
+      "reference_rasi": 6
+    },
+    "expected": 7,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 8,
+      "reference_rasi": 6
+    },
+    "expected": 1,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 1,
+      "reference_rasi": 6
+    },
+    "expected": 8,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 9,
+      "reference_rasi": 6
+    },
+    "expected": 2,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 2,
+      "reference_rasi": 6
+    },
+    "expected": 9,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 10,
+      "reference_rasi": 6
+    },
+    "expected": 3,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 3,
+      "reference_rasi": 6
+    },
+    "expected": 10,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 11,
+      "reference_rasi": 6
+    },
+    "expected": 4,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 4,
+      "reference_rasi": 6
+    },
+    "expected": 11,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 12,
+      "reference_rasi": 6
+    },
+    "expected": 5,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 5,
+      "reference_rasi": 6
+    },
+    "expected": 12,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 1,
+      "reference_rasi": 7
+    },
+    "expected": 7,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 7,
+      "reference_rasi": 7
+    },
+    "expected": 1,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 2,
+      "reference_rasi": 7
+    },
+    "expected": 8,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 8,
+      "reference_rasi": 7
+    },
+    "expected": 2,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 3,
+      "reference_rasi": 7
+    },
+    "expected": 9,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 9,
+      "reference_rasi": 7
+    },
+    "expected": 3,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 4,
+      "reference_rasi": 7
+    },
+    "expected": 10,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 10,
+      "reference_rasi": 7
+    },
+    "expected": 4,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 5,
+      "reference_rasi": 7
+    },
+    "expected": 11,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 11,
+      "reference_rasi": 7
+    },
+    "expected": 5,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 6,
+      "reference_rasi": 7
+    },
+    "expected": 12,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 12,
+      "reference_rasi": 7
+    },
+    "expected": 6,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 7,
+      "reference_rasi": 7
+    },
+    "expected": 1,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 1,
+      "reference_rasi": 7
+    },
+    "expected": 7,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 8,
+      "reference_rasi": 7
+    },
+    "expected": 2,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 2,
+      "reference_rasi": 7
+    },
+    "expected": 8,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 9,
+      "reference_rasi": 7
+    },
+    "expected": 3,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 3,
+      "reference_rasi": 7
+    },
+    "expected": 9,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 10,
+      "reference_rasi": 7
+    },
+    "expected": 4,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 4,
+      "reference_rasi": 7
+    },
+    "expected": 10,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 11,
+      "reference_rasi": 7
+    },
+    "expected": 5,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 5,
+      "reference_rasi": 7
+    },
+    "expected": 11,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 12,
+      "reference_rasi": 7
+    },
+    "expected": 6,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 6,
+      "reference_rasi": 7
+    },
+    "expected": 12,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 1,
+      "reference_rasi": 8
+    },
+    "expected": 8,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 8,
+      "reference_rasi": 8
+    },
+    "expected": 1,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 2,
+      "reference_rasi": 8
+    },
+    "expected": 9,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 9,
+      "reference_rasi": 8
+    },
+    "expected": 2,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 3,
+      "reference_rasi": 8
+    },
+    "expected": 10,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 10,
+      "reference_rasi": 8
+    },
+    "expected": 3,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 4,
+      "reference_rasi": 8
+    },
+    "expected": 11,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 11,
+      "reference_rasi": 8
+    },
+    "expected": 4,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 5,
+      "reference_rasi": 8
+    },
+    "expected": 12,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 12,
+      "reference_rasi": 8
+    },
+    "expected": 5,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 6,
+      "reference_rasi": 8
+    },
+    "expected": 1,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 1,
+      "reference_rasi": 8
+    },
+    "expected": 6,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 7,
+      "reference_rasi": 8
+    },
+    "expected": 2,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 2,
+      "reference_rasi": 8
+    },
+    "expected": 7,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 8,
+      "reference_rasi": 8
+    },
+    "expected": 3,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 3,
+      "reference_rasi": 8
+    },
+    "expected": 8,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 9,
+      "reference_rasi": 8
+    },
+    "expected": 4,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 4,
+      "reference_rasi": 8
+    },
+    "expected": 9,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 10,
+      "reference_rasi": 8
+    },
+    "expected": 5,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 5,
+      "reference_rasi": 8
+    },
+    "expected": 10,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 11,
+      "reference_rasi": 8
+    },
+    "expected": 6,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 6,
+      "reference_rasi": 8
+    },
+    "expected": 11,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 12,
+      "reference_rasi": 8
+    },
+    "expected": 7,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 7,
+      "reference_rasi": 8
+    },
+    "expected": 12,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 1,
+      "reference_rasi": 9
+    },
+    "expected": 9,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 9,
+      "reference_rasi": 9
+    },
+    "expected": 1,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 2,
+      "reference_rasi": 9
+    },
+    "expected": 10,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 10,
+      "reference_rasi": 9
+    },
+    "expected": 2,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 3,
+      "reference_rasi": 9
+    },
+    "expected": 11,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 11,
+      "reference_rasi": 9
+    },
+    "expected": 3,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 4,
+      "reference_rasi": 9
+    },
+    "expected": 12,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 12,
+      "reference_rasi": 9
+    },
+    "expected": 4,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 5,
+      "reference_rasi": 9
+    },
+    "expected": 1,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 1,
+      "reference_rasi": 9
+    },
+    "expected": 5,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 6,
+      "reference_rasi": 9
+    },
+    "expected": 2,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 2,
+      "reference_rasi": 9
+    },
+    "expected": 6,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 7,
+      "reference_rasi": 9
+    },
+    "expected": 3,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 3,
+      "reference_rasi": 9
+    },
+    "expected": 7,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 8,
+      "reference_rasi": 9
+    },
+    "expected": 4,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 4,
+      "reference_rasi": 9
+    },
+    "expected": 8,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 9,
+      "reference_rasi": 9
+    },
+    "expected": 5,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 5,
+      "reference_rasi": 9
+    },
+    "expected": 9,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 10,
+      "reference_rasi": 9
+    },
+    "expected": 6,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 6,
+      "reference_rasi": 9
+    },
+    "expected": 10,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 11,
+      "reference_rasi": 9
+    },
+    "expected": 7,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 7,
+      "reference_rasi": 9
+    },
+    "expected": 11,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 12,
+      "reference_rasi": 9
+    },
+    "expected": 8,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 8,
+      "reference_rasi": 9
+    },
+    "expected": 12,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 1,
+      "reference_rasi": 10
+    },
+    "expected": 10,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 10,
+      "reference_rasi": 10
+    },
+    "expected": 1,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 2,
+      "reference_rasi": 10
+    },
+    "expected": 11,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 11,
+      "reference_rasi": 10
+    },
+    "expected": 2,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 3,
+      "reference_rasi": 10
+    },
+    "expected": 12,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 12,
+      "reference_rasi": 10
+    },
+    "expected": 3,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 4,
+      "reference_rasi": 10
+    },
+    "expected": 1,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 1,
+      "reference_rasi": 10
+    },
+    "expected": 4,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 5,
+      "reference_rasi": 10
+    },
+    "expected": 2,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 2,
+      "reference_rasi": 10
+    },
+    "expected": 5,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 6,
+      "reference_rasi": 10
+    },
+    "expected": 3,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 3,
+      "reference_rasi": 10
+    },
+    "expected": 6,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 7,
+      "reference_rasi": 10
+    },
+    "expected": 4,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 4,
+      "reference_rasi": 10
+    },
+    "expected": 7,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 8,
+      "reference_rasi": 10
+    },
+    "expected": 5,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 5,
+      "reference_rasi": 10
+    },
+    "expected": 8,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 9,
+      "reference_rasi": 10
+    },
+    "expected": 6,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 6,
+      "reference_rasi": 10
+    },
+    "expected": 9,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 10,
+      "reference_rasi": 10
+    },
+    "expected": 7,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 7,
+      "reference_rasi": 10
+    },
+    "expected": 10,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 11,
+      "reference_rasi": 10
+    },
+    "expected": 8,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 8,
+      "reference_rasi": 10
+    },
+    "expected": 11,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 12,
+      "reference_rasi": 10
+    },
+    "expected": 9,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 9,
+      "reference_rasi": 10
+    },
+    "expected": 12,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 1,
+      "reference_rasi": 11
+    },
+    "expected": 11,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 11,
+      "reference_rasi": 11
+    },
+    "expected": 1,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 2,
+      "reference_rasi": 11
+    },
+    "expected": 12,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 12,
+      "reference_rasi": 11
+    },
+    "expected": 2,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 3,
+      "reference_rasi": 11
+    },
+    "expected": 1,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 1,
+      "reference_rasi": 11
+    },
+    "expected": 3,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 4,
+      "reference_rasi": 11
+    },
+    "expected": 2,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 2,
+      "reference_rasi": 11
+    },
+    "expected": 4,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 5,
+      "reference_rasi": 11
+    },
+    "expected": 3,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 3,
+      "reference_rasi": 11
+    },
+    "expected": 5,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 6,
+      "reference_rasi": 11
+    },
+    "expected": 4,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 4,
+      "reference_rasi": 11
+    },
+    "expected": 6,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 7,
+      "reference_rasi": 11
+    },
+    "expected": 5,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 5,
+      "reference_rasi": 11
+    },
+    "expected": 7,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 8,
+      "reference_rasi": 11
+    },
+    "expected": 6,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 6,
+      "reference_rasi": 11
+    },
+    "expected": 8,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 9,
+      "reference_rasi": 11
+    },
+    "expected": 7,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 7,
+      "reference_rasi": 11
+    },
+    "expected": 9,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 10,
+      "reference_rasi": 11
+    },
+    "expected": 8,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 8,
+      "reference_rasi": 11
+    },
+    "expected": 10,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 11,
+      "reference_rasi": 11
+    },
+    "expected": 9,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 9,
+      "reference_rasi": 11
+    },
+    "expected": 11,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 12,
+      "reference_rasi": 11
+    },
+    "expected": 10,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 10,
+      "reference_rasi": 11
+    },
+    "expected": 12,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 1,
+      "reference_rasi": 12
+    },
+    "expected": 12,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 12,
+      "reference_rasi": 12
+    },
+    "expected": 1,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 2,
+      "reference_rasi": 12
+    },
+    "expected": 1,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 1,
+      "reference_rasi": 12
+    },
+    "expected": 2,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 3,
+      "reference_rasi": 12
+    },
+    "expected": 2,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 2,
+      "reference_rasi": 12
+    },
+    "expected": 3,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 4,
+      "reference_rasi": 12
+    },
+    "expected": 3,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 3,
+      "reference_rasi": 12
+    },
+    "expected": 4,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 5,
+      "reference_rasi": 12
+    },
+    "expected": 4,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 4,
+      "reference_rasi": 12
+    },
+    "expected": 5,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 6,
+      "reference_rasi": 12
+    },
+    "expected": 5,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 5,
+      "reference_rasi": 12
+    },
+    "expected": 6,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 7,
+      "reference_rasi": 12
+    },
+    "expected": 6,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 6,
+      "reference_rasi": 12
+    },
+    "expected": 7,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 8,
+      "reference_rasi": 12
+    },
+    "expected": 7,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 7,
+      "reference_rasi": 12
+    },
+    "expected": 8,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 9,
+      "reference_rasi": 12
+    },
+    "expected": 8,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 8,
+      "reference_rasi": 12
+    },
+    "expected": 9,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 10,
+      "reference_rasi": 12
+    },
+    "expected": 9,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 9,
+      "reference_rasi": 12
+    },
+    "expected": 10,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 11,
+      "reference_rasi": 12
+    },
+    "expected": 10,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 10,
+      "reference_rasi": 12
+    },
+    "expected": 11,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "BHAVA-002",
+    "inputs": {
+      "house": 12,
+      "reference_rasi": 12
+    },
+    "expected": 11,
+    "origin": "all inverse mappings"
+  },
+  {
+    "rule_id": "BHAVA-001",
+    "inputs": {
+      "planet_rasi": 11,
+      "reference_rasi": 12
+    },
+    "expected": 12,
+    "origin": "all forward mappings"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 1
+    },
+    "expected": 11,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 0,
+      "sun": 0
+    },
+    "expected": 1,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 21599,
+      "sun": 0
+    },
+    "expected": 1,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 2
+    },
+    "expected": 1,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 21600,
+      "sun": 0
+    },
+    "expected": 2,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 43199,
+      "sun": 0
+    },
+    "expected": 2,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 3
+    },
+    "expected": 2,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 43200,
+      "sun": 0
+    },
+    "expected": 3,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 64799,
+      "sun": 0
+    },
+    "expected": 3,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 4
+    },
+    "expected": 3,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 64800,
+      "sun": 0
+    },
+    "expected": 4,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 86399,
+      "sun": 0
+    },
+    "expected": 4,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 5
+    },
+    "expected": 4,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 86400,
+      "sun": 0
+    },
+    "expected": 5,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 107999,
+      "sun": 0
+    },
+    "expected": 5,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 6
+    },
+    "expected": 5,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 108000,
+      "sun": 0
+    },
+    "expected": 6,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 129599,
+      "sun": 0
+    },
+    "expected": 6,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 7
+    },
+    "expected": 6,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 129600,
+      "sun": 0
+    },
+    "expected": 7,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 151199,
+      "sun": 0
+    },
+    "expected": 7,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 8
+    },
+    "expected": 7,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 151200,
+      "sun": 0
+    },
+    "expected": 8,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 172799,
+      "sun": 0
+    },
+    "expected": 8,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 9
+    },
+    "expected": 1,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 172800,
+      "sun": 0
+    },
+    "expected": 9,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 194399,
+      "sun": 0
+    },
+    "expected": 9,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 10
+    },
+    "expected": 2,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 194400,
+      "sun": 0
+    },
+    "expected": 10,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 215999,
+      "sun": 0
+    },
+    "expected": 10,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 11
+    },
+    "expected": 3,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 216000,
+      "sun": 0
+    },
+    "expected": 11,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 237599,
+      "sun": 0
+    },
+    "expected": 11,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 12
+    },
+    "expected": 4,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 237600,
+      "sun": 0
+    },
+    "expected": 12,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 259199,
+      "sun": 0
+    },
+    "expected": 12,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 13
+    },
+    "expected": 5,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 259200,
+      "sun": 0
+    },
+    "expected": 13,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 280799,
+      "sun": 0
+    },
+    "expected": 13,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 14
+    },
+    "expected": 6,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 280800,
+      "sun": 0
+    },
+    "expected": 14,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 302399,
+      "sun": 0
+    },
+    "expected": 14,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 15
+    },
+    "expected": 7,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 302400,
+      "sun": 0
+    },
+    "expected": 15,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 323999,
+      "sun": 0
+    },
+    "expected": 15,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 16
+    },
+    "expected": 1,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 324000,
+      "sun": 0
+    },
+    "expected": 16,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 345599,
+      "sun": 0
+    },
+    "expected": 16,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 17
+    },
+    "expected": 2,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 345600,
+      "sun": 0
+    },
+    "expected": 17,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 367199,
+      "sun": 0
+    },
+    "expected": 17,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 18
+    },
+    "expected": 3,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 367200,
+      "sun": 0
+    },
+    "expected": 18,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 388799,
+      "sun": 0
+    },
+    "expected": 18,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 19
+    },
+    "expected": 4,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 388800,
+      "sun": 0
+    },
+    "expected": 19,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 410399,
+      "sun": 0
+    },
+    "expected": 19,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 20
+    },
+    "expected": 5,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 410400,
+      "sun": 0
+    },
+    "expected": 20,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 431999,
+      "sun": 0
+    },
+    "expected": 20,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 21
+    },
+    "expected": 6,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 432000,
+      "sun": 0
+    },
+    "expected": 21,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 453599,
+      "sun": 0
+    },
+    "expected": 21,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 22
+    },
+    "expected": 7,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 453600,
+      "sun": 0
+    },
+    "expected": 22,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 475199,
+      "sun": 0
+    },
+    "expected": 22,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 23
+    },
+    "expected": 1,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 475200,
+      "sun": 0
+    },
+    "expected": 23,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 496799,
+      "sun": 0
+    },
+    "expected": 23,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 24
+    },
+    "expected": 2,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 496800,
+      "sun": 0
+    },
+    "expected": 24,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 518399,
+      "sun": 0
+    },
+    "expected": 24,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 25
+    },
+    "expected": 3,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 518400,
+      "sun": 0
+    },
+    "expected": 25,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 539999,
+      "sun": 0
+    },
+    "expected": 25,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 26
+    },
+    "expected": 4,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 540000,
+      "sun": 0
+    },
+    "expected": 26,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 561599,
+      "sun": 0
+    },
+    "expected": 26,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 27
+    },
+    "expected": 5,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 561600,
+      "sun": 0
+    },
+    "expected": 27,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 583199,
+      "sun": 0
+    },
+    "expected": 27,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 28
+    },
+    "expected": 6,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 583200,
+      "sun": 0
+    },
+    "expected": 28,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 604799,
+      "sun": 0
+    },
+    "expected": 28,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 29
+    },
+    "expected": 7,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 604800,
+      "sun": 0
+    },
+    "expected": 29,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 626399,
+      "sun": 0
+    },
+    "expected": 29,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 30
+    },
+    "expected": 1,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 626400,
+      "sun": 0
+    },
+    "expected": 30,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 647999,
+      "sun": 0
+    },
+    "expected": 30,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 31
+    },
+    "expected": 2,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 648000,
+      "sun": 0
+    },
+    "expected": 31,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 669599,
+      "sun": 0
+    },
+    "expected": 31,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 32
+    },
+    "expected": 3,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 669600,
+      "sun": 0
+    },
+    "expected": 32,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 691199,
+      "sun": 0
+    },
+    "expected": 32,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 33
+    },
+    "expected": 4,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 691200,
+      "sun": 0
+    },
+    "expected": 33,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 712799,
+      "sun": 0
+    },
+    "expected": 33,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 34
+    },
+    "expected": 5,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 712800,
+      "sun": 0
+    },
+    "expected": 34,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 734399,
+      "sun": 0
+    },
+    "expected": 34,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 35
+    },
+    "expected": 6,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 734400,
+      "sun": 0
+    },
+    "expected": 35,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 755999,
+      "sun": 0
+    },
+    "expected": 35,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 36
+    },
+    "expected": 7,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 756000,
+      "sun": 0
+    },
+    "expected": 36,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 777599,
+      "sun": 0
+    },
+    "expected": 36,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 37
+    },
+    "expected": 1,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 777600,
+      "sun": 0
+    },
+    "expected": 37,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 799199,
+      "sun": 0
+    },
+    "expected": 37,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 38
+    },
+    "expected": 2,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 799200,
+      "sun": 0
+    },
+    "expected": 38,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 820799,
+      "sun": 0
+    },
+    "expected": 38,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 39
+    },
+    "expected": 3,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 820800,
+      "sun": 0
+    },
+    "expected": 39,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 842399,
+      "sun": 0
+    },
+    "expected": 39,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 40
+    },
+    "expected": 4,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 842400,
+      "sun": 0
+    },
+    "expected": 40,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 863999,
+      "sun": 0
+    },
+    "expected": 40,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 41
+    },
+    "expected": 5,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 864000,
+      "sun": 0
+    },
+    "expected": 41,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 885599,
+      "sun": 0
+    },
+    "expected": 41,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 42
+    },
+    "expected": 6,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 885600,
+      "sun": 0
+    },
+    "expected": 42,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 907199,
+      "sun": 0
+    },
+    "expected": 42,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 43
+    },
+    "expected": 7,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 907200,
+      "sun": 0
+    },
+    "expected": 43,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 928799,
+      "sun": 0
+    },
+    "expected": 43,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 44
+    },
+    "expected": 1,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 928800,
+      "sun": 0
+    },
+    "expected": 44,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 950399,
+      "sun": 0
+    },
+    "expected": 44,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 45
+    },
+    "expected": 2,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 950400,
+      "sun": 0
+    },
+    "expected": 45,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 971999,
+      "sun": 0
+    },
+    "expected": 45,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 46
+    },
+    "expected": 3,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 972000,
+      "sun": 0
+    },
+    "expected": 46,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 993599,
+      "sun": 0
+    },
+    "expected": 46,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 47
+    },
+    "expected": 4,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 993600,
+      "sun": 0
+    },
+    "expected": 47,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1015199,
+      "sun": 0
+    },
+    "expected": 47,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 48
+    },
+    "expected": 5,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1015200,
+      "sun": 0
+    },
+    "expected": 48,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1036799,
+      "sun": 0
+    },
+    "expected": 48,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 49
+    },
+    "expected": 6,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1036800,
+      "sun": 0
+    },
+    "expected": 49,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1058399,
+      "sun": 0
+    },
+    "expected": 49,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 50
+    },
+    "expected": 7,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1058400,
+      "sun": 0
+    },
+    "expected": 50,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1079999,
+      "sun": 0
+    },
+    "expected": 50,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 51
+    },
+    "expected": 1,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1080000,
+      "sun": 0
+    },
+    "expected": 51,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1101599,
+      "sun": 0
+    },
+    "expected": 51,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 52
+    },
+    "expected": 2,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1101600,
+      "sun": 0
+    },
+    "expected": 52,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1123199,
+      "sun": 0
+    },
+    "expected": 52,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 53
+    },
+    "expected": 3,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1123200,
+      "sun": 0
+    },
+    "expected": 53,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1144799,
+      "sun": 0
+    },
+    "expected": 53,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 54
+    },
+    "expected": 4,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1144800,
+      "sun": 0
+    },
+    "expected": 54,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1166399,
+      "sun": 0
+    },
+    "expected": 54,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 55
+    },
+    "expected": 5,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1166400,
+      "sun": 0
+    },
+    "expected": 55,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1187999,
+      "sun": 0
+    },
+    "expected": 55,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 56
+    },
+    "expected": 6,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1188000,
+      "sun": 0
+    },
+    "expected": 56,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1209599,
+      "sun": 0
+    },
+    "expected": 56,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 57
+    },
+    "expected": 7,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1209600,
+      "sun": 0
+    },
+    "expected": 57,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1231199,
+      "sun": 0
+    },
+    "expected": 57,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 58
+    },
+    "expected": 8,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1231200,
+      "sun": 0
+    },
+    "expected": 58,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1252799,
+      "sun": 0
+    },
+    "expected": 58,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 59
+    },
+    "expected": 9,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1252800,
+      "sun": 0
+    },
+    "expected": 59,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1274399,
+      "sun": 0
+    },
+    "expected": 59,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-002",
+    "inputs": {
+      "slot": 60
+    },
+    "expected": 10,
+    "origin": "source sequence p17"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1274400,
+      "sun": 0
+    },
+    "expected": 60,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 1295999,
+      "sun": 0
+    },
+    "expected": 60,
+    "origin": "all half-tithi boundaries"
+  },
+  {
+    "rule_id": "KARANA-001",
+    "inputs": {
+      "moon": 0,
+      "sun": 1
+    },
+    "expected": 60,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 1
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 2
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 3
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 4
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 5
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 6
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 7
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 8
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 9
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 10
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 11
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 12
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 13
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 14
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 15
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 16
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 17
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 18
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 19
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 20
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 21
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 22
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 23
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 1,
+      "hora": 24
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 1
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 2
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 3
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 4
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 5
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 6
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 7
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 8
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 9
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 10
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 11
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 12
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 13
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 14
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 15
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 16
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 17
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 18
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 19
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 20
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 21
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 22
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 23
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 2,
+      "hora": 24
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 1
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 2
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 3
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 4
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 5
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 6
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 7
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 8
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 9
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 10
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 11
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 12
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 13
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 14
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 15
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 16
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 17
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 18
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 19
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 20
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 21
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 22
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 23
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 3,
+      "hora": 24
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 1
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 2
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 3
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 4
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 5
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 6
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 7
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 8
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 9
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 10
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 11
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 12
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 13
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 14
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 15
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 16
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 17
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 18
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 19
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 20
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 21
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 22
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 23
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 24
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 1
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 2
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 3
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 4
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 5
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 6
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 7
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 8
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 9
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 10
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 11
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 12
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 13
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 14
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 15
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 16
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 17
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 18
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 19
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 20
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 21
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 22
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 23
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 5,
+      "hora": 24
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 1
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 2
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 3
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 4
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 5
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 6
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 7
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 8
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 9
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 10
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 11
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 12
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 13
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 14
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 15
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 16
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 17
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 18
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 19
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 20
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 21
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 22
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 23
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 6,
+      "hora": 24
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 1
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 2
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 3
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 4
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 5
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 6
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 7
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 8
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 9
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 10
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 11
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 12
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 13
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 14
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 15
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 16
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 17
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 18
+    },
+    "expected": 1,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 19
+    },
+    "expected": 6,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 20
+    },
+    "expected": 4,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 21
+    },
+    "expected": 2,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 22
+    },
+    "expected": 7,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 23
+    },
+    "expected": 5,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 7,
+      "hora": 24
+    },
+    "expected": 3,
+    "origin": "all weekday/hora combinations"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 0,
+      "day_duration": 86400
+    },
+    "expected": 1,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 3599,
+      "day_duration": 86400
+    },
+    "expected": 1,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 3600,
+      "day_duration": 86400
+    },
+    "expected": 2,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 7199,
+      "day_duration": 86400
+    },
+    "expected": 2,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 7200,
+      "day_duration": 86400
+    },
+    "expected": 3,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 10799,
+      "day_duration": 86400
+    },
+    "expected": 3,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 10800,
+      "day_duration": 86400
+    },
+    "expected": 4,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 14399,
+      "day_duration": 86400
+    },
+    "expected": 4,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 14400,
+      "day_duration": 86400
+    },
+    "expected": 5,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 17999,
+      "day_duration": 86400
+    },
+    "expected": 5,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 18000,
+      "day_duration": 86400
+    },
+    "expected": 6,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 21599,
+      "day_duration": 86400
+    },
+    "expected": 6,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 21600,
+      "day_duration": 86400
+    },
+    "expected": 7,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 25199,
+      "day_duration": 86400
+    },
+    "expected": 7,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 25200,
+      "day_duration": 86400
+    },
+    "expected": 8,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 28799,
+      "day_duration": 86400
+    },
+    "expected": 8,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 28800,
+      "day_duration": 86400
+    },
+    "expected": 9,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 32399,
+      "day_duration": 86400
+    },
+    "expected": 9,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 32400,
+      "day_duration": 86400
+    },
+    "expected": 10,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 35999,
+      "day_duration": 86400
+    },
+    "expected": 10,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 36000,
+      "day_duration": 86400
+    },
+    "expected": 11,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 39599,
+      "day_duration": 86400
+    },
+    "expected": 11,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 39600,
+      "day_duration": 86400
+    },
+    "expected": 12,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 43199,
+      "day_duration": 86400
+    },
+    "expected": 12,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 43200,
+      "day_duration": 86400
+    },
+    "expected": 13,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 46799,
+      "day_duration": 86400
+    },
+    "expected": 13,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 46800,
+      "day_duration": 86400
+    },
+    "expected": 14,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 50399,
+      "day_duration": 86400
+    },
+    "expected": 14,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 50400,
+      "day_duration": 86400
+    },
+    "expected": 15,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 53999,
+      "day_duration": 86400
+    },
+    "expected": 15,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 54000,
+      "day_duration": 86400
+    },
+    "expected": 16,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 57599,
+      "day_duration": 86400
+    },
+    "expected": 16,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 57600,
+      "day_duration": 86400
+    },
+    "expected": 17,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 61199,
+      "day_duration": 86400
+    },
+    "expected": 17,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 61200,
+      "day_duration": 86400
+    },
+    "expected": 18,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 64799,
+      "day_duration": 86400
+    },
+    "expected": 18,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 64800,
+      "day_duration": 86400
+    },
+    "expected": 19,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 68399,
+      "day_duration": 86400
+    },
+    "expected": 19,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 68400,
+      "day_duration": 86400
+    },
+    "expected": 20,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 71999,
+      "day_duration": 86400
+    },
+    "expected": 20,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 72000,
+      "day_duration": 86400
+    },
+    "expected": 21,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 75599,
+      "day_duration": 86400
+    },
+    "expected": 21,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 75600,
+      "day_duration": 86400
+    },
+    "expected": 22,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 79199,
+      "day_duration": 86400
+    },
+    "expected": 22,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 79200,
+      "day_duration": 86400
+    },
+    "expected": 23,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 82799,
+      "day_duration": 86400
+    },
+    "expected": 23,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 82800,
+      "day_duration": 86400
+    },
+    "expected": 24,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 86399,
+      "day_duration": 86400
+    },
+    "expected": 24,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 0,
+      "day_duration": 86424
+    },
+    "expected": 1,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 3600,
+      "day_duration": 86424
+    },
+    "expected": 1,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 3601,
+      "day_duration": 86424
+    },
+    "expected": 2,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 7201,
+      "day_duration": 86424
+    },
+    "expected": 2,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 7202,
+      "day_duration": 86424
+    },
+    "expected": 3,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 10802,
+      "day_duration": 86424
+    },
+    "expected": 3,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 10803,
+      "day_duration": 86424
+    },
+    "expected": 4,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 14403,
+      "day_duration": 86424
+    },
+    "expected": 4,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 14404,
+      "day_duration": 86424
+    },
+    "expected": 5,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 18004,
+      "day_duration": 86424
+    },
+    "expected": 5,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 18005,
+      "day_duration": 86424
+    },
+    "expected": 6,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 21605,
+      "day_duration": 86424
+    },
+    "expected": 6,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 21606,
+      "day_duration": 86424
+    },
+    "expected": 7,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 25206,
+      "day_duration": 86424
+    },
+    "expected": 7,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 25207,
+      "day_duration": 86424
+    },
+    "expected": 8,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 28807,
+      "day_duration": 86424
+    },
+    "expected": 8,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 28808,
+      "day_duration": 86424
+    },
+    "expected": 9,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 32408,
+      "day_duration": 86424
+    },
+    "expected": 9,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 32409,
+      "day_duration": 86424
+    },
+    "expected": 10,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 36009,
+      "day_duration": 86424
+    },
+    "expected": 10,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 36010,
+      "day_duration": 86424
+    },
+    "expected": 11,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 39610,
+      "day_duration": 86424
+    },
+    "expected": 11,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 39611,
+      "day_duration": 86424
+    },
+    "expected": 12,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 43211,
+      "day_duration": 86424
+    },
+    "expected": 12,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 43212,
+      "day_duration": 86424
+    },
+    "expected": 13,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 46812,
+      "day_duration": 86424
+    },
+    "expected": 13,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 46813,
+      "day_duration": 86424
+    },
+    "expected": 14,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 50413,
+      "day_duration": 86424
+    },
+    "expected": 14,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 50414,
+      "day_duration": 86424
+    },
+    "expected": 15,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 54014,
+      "day_duration": 86424
+    },
+    "expected": 15,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 54015,
+      "day_duration": 86424
+    },
+    "expected": 16,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 57615,
+      "day_duration": 86424
+    },
+    "expected": 16,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 57616,
+      "day_duration": 86424
+    },
+    "expected": 17,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 61216,
+      "day_duration": 86424
+    },
+    "expected": 17,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 61217,
+      "day_duration": 86424
+    },
+    "expected": 18,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 64817,
+      "day_duration": 86424
+    },
+    "expected": 18,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 64818,
+      "day_duration": 86424
+    },
+    "expected": 19,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 68418,
+      "day_duration": 86424
+    },
+    "expected": 19,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 68419,
+      "day_duration": 86424
+    },
+    "expected": 20,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 72019,
+      "day_duration": 86424
+    },
+    "expected": 20,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 72020,
+      "day_duration": 86424
+    },
+    "expected": 21,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 75620,
+      "day_duration": 86424
+    },
+    "expected": 21,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 75621,
+      "day_duration": 86424
+    },
+    "expected": 22,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 79221,
+      "day_duration": 86424
+    },
+    "expected": 22,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 79222,
+      "day_duration": 86424
+    },
+    "expected": 23,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 82822,
+      "day_duration": 86424
+    },
+    "expected": 23,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 82823,
+      "day_duration": 86424
+    },
+    "expected": 24,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 86423,
+      "day_duration": 86424
+    },
+    "expected": 24,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 0,
+      "day_duration": 86376
+    },
+    "expected": 1,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 3598,
+      "day_duration": 86376
+    },
+    "expected": 1,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 3599,
+      "day_duration": 86376
+    },
+    "expected": 2,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 7197,
+      "day_duration": 86376
+    },
+    "expected": 2,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 7198,
+      "day_duration": 86376
+    },
+    "expected": 3,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 10796,
+      "day_duration": 86376
+    },
+    "expected": 3,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 10797,
+      "day_duration": 86376
+    },
+    "expected": 4,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 14395,
+      "day_duration": 86376
+    },
+    "expected": 4,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 14396,
+      "day_duration": 86376
+    },
+    "expected": 5,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 17994,
+      "day_duration": 86376
+    },
+    "expected": 5,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 17995,
+      "day_duration": 86376
+    },
+    "expected": 6,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 21593,
+      "day_duration": 86376
+    },
+    "expected": 6,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 21594,
+      "day_duration": 86376
+    },
+    "expected": 7,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 25192,
+      "day_duration": 86376
+    },
+    "expected": 7,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 25193,
+      "day_duration": 86376
+    },
+    "expected": 8,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 28791,
+      "day_duration": 86376
+    },
+    "expected": 8,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 28792,
+      "day_duration": 86376
+    },
+    "expected": 9,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 32390,
+      "day_duration": 86376
+    },
+    "expected": 9,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 32391,
+      "day_duration": 86376
+    },
+    "expected": 10,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 35989,
+      "day_duration": 86376
+    },
+    "expected": 10,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 35990,
+      "day_duration": 86376
+    },
+    "expected": 11,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 39588,
+      "day_duration": 86376
+    },
+    "expected": 11,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 39589,
+      "day_duration": 86376
+    },
+    "expected": 12,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 43187,
+      "day_duration": 86376
+    },
+    "expected": 12,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 43188,
+      "day_duration": 86376
+    },
+    "expected": 13,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 46786,
+      "day_duration": 86376
+    },
+    "expected": 13,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 46787,
+      "day_duration": 86376
+    },
+    "expected": 14,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 50385,
+      "day_duration": 86376
+    },
+    "expected": 14,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 50386,
+      "day_duration": 86376
+    },
+    "expected": 15,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 53984,
+      "day_duration": 86376
+    },
+    "expected": 15,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 53985,
+      "day_duration": 86376
+    },
+    "expected": 16,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 57583,
+      "day_duration": 86376
+    },
+    "expected": 16,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 57584,
+      "day_duration": 86376
+    },
+    "expected": 17,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 61182,
+      "day_duration": 86376
+    },
+    "expected": 17,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 61183,
+      "day_duration": 86376
+    },
+    "expected": 18,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 64781,
+      "day_duration": 86376
+    },
+    "expected": 18,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 64782,
+      "day_duration": 86376
+    },
+    "expected": 19,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 68380,
+      "day_duration": 86376
+    },
+    "expected": 19,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 68381,
+      "day_duration": 86376
+    },
+    "expected": 20,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 71979,
+      "day_duration": 86376
+    },
+    "expected": 20,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 71980,
+      "day_duration": 86376
+    },
+    "expected": 21,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 75578,
+      "day_duration": 86376
+    },
+    "expected": 21,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 75579,
+      "day_duration": 86376
+    },
+    "expected": 22,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 79177,
+      "day_duration": 86376
+    },
+    "expected": 22,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 79178,
+      "day_duration": 86376
+    },
+    "expected": 23,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 82776,
+      "day_duration": 86376
+    },
+    "expected": 23,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 82777,
+      "day_duration": 86376
+    },
+    "expected": 24,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 86375,
+      "day_duration": 86376
+    },
+    "expected": 24,
+    "origin": "equal interval boundaries"
+  },
+  {
+    "rule_id": "HORA-001",
+    "inputs": {
+      "elapsed": 55800,
+      "day_duration": 86400
+    },
+    "expected": 16,
+    "origin": "SRC-002 p17 example; assumes 24h interval"
+  },
+  {
+    "rule_id": "HORA-002",
+    "inputs": {
+      "weekday": 4,
+      "hora": 16
+    },
+    "expected": 2,
+    "origin": "SRC-002 p17 example"
+  },
+  {
+    "rule_id": "AYAN-001",
+    "inputs": {
+      "tropical_longitude": 0,
+      "ayanamsa": 1
+    },
+    "expected": 1295999,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "AYAN-001",
+    "inputs": {
+      "tropical_longitude": 108000,
+      "ayanamsa": 108000
+    },
+    "expected": 0,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "AYAN-001",
+    "inputs": {
+      "tropical_longitude": 108000,
+      "ayanamsa": 0
+    },
+    "expected": 108000,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "AYAN-001",
+    "inputs": {
+      "tropical_longitude": 0,
+      "ayanamsa": -1
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 1
+    },
+    "expected": 9,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 2
+    },
+    "expected": 6,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 3
+    },
+    "expected": 1,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 4
+    },
+    "expected": 2,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 5
+    },
+    "expected": 3,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 6
+    },
+    "expected": 8,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 7
+    },
+    "expected": 5,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 8
+    },
+    "expected": 7,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 9
+    },
+    "expected": 4,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 10
+    },
+    "expected": 9,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 11
+    },
+    "expected": 6,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 12
+    },
+    "expected": 1,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 13
+    },
+    "expected": 2,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 14
+    },
+    "expected": 3,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 15
+    },
+    "expected": 8,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 16
+    },
+    "expected": 5,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 17
+    },
+    "expected": 7,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 18
+    },
+    "expected": 4,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 19
+    },
+    "expected": 9,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 20
+    },
+    "expected": 6,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 21
+    },
+    "expected": 1,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 22
+    },
+    "expected": 2,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 23
+    },
+    "expected": 3,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 24
+    },
+    "expected": 8,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 25
+    },
+    "expected": 5,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 26
+    },
+    "expected": 7,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "NAKHAT-002",
+    "inputs": {
+      "nakshatra": 27
+    },
+    "expected": 4,
+    "origin": "SRC-002 Table 2"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 1
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 1
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 2
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 2
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 3
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 3
+    },
+    "expected": 3,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 4
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 4
+    },
+    "expected": 4,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 5
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 5
+    },
+    "expected": 5,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 6
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 6
+    },
+    "expected": 6,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 7
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 7
+    },
+    "expected": 7,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 8
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 8
+    },
+    "expected": 8,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 9
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 9
+    },
+    "expected": 9,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 10
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 10
+    },
+    "expected": 10,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 11
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 11
+    },
+    "expected": 11,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 12
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 12
+    },
+    "expected": 12,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 13
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 13
+    },
+    "expected": 13,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 14
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 14
+    },
+    "expected": 14,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 15
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 15
+    },
+    "expected": 15,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 16
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 16
+    },
+    "expected": 1,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 17
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 17
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 18
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 18
+    },
+    "expected": 3,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 19
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 19
+    },
+    "expected": 4,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 20
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 20
+    },
+    "expected": 5,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 21
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 21
+    },
+    "expected": 6,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 22
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 22
+    },
+    "expected": 7,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 23
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 23
+    },
+    "expected": 8,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 24
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 24
+    },
+    "expected": 9,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 25
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 25
+    },
+    "expected": 10,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 26
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 26
+    },
+    "expected": 11,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 27
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 27
+    },
+    "expected": 12,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 28
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 28
+    },
+    "expected": 13,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 29
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 29
+    },
+    "expected": 14,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-002",
+    "inputs": {
+      "tithi": 30
+    },
+    "expected": 2,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-003",
+    "inputs": {
+      "tithi": 30
+    },
+    "expected": 15,
+    "origin": "derived boundary"
+  },
+  {
+    "rule_id": "TITHI-001",
+    "inputs": {
+      "moon": 484980,
+      "sun": 1073580
+    },
+    "expected": 17,
+    "origin": "SRC-002 p14/p17 exercises 3–4 / p20 answers"
+  },
+  {
+    "rule_id": "YOGA-001",
+    "inputs": {
+      "moon": 484980,
+      "sun": 1073580
+    },
+    "expected": 6,
+    "origin": "SRC-002 p14/p17 exercises 3–4 / p20 answers"
+  }
+]

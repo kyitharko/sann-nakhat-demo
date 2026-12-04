@@ -1,0 +1,60 @@
+{
+  "version": "0.1.0",
+  "note_en": "User-interface wording (not astrological terminology). Astrological labels come from terminology_v0.2.json. Needs native-speaker review.",
+  "title": "ဆန်းနက္ခတ် — Sann Nakhat",
+  "subtitle": "ဗေဒင်တွက်ချက်မှု အထောက်အကူပြုစနစ်",
+  "disclaimer": "ဤစနစ်သည် တွက်ချက်မှုရလဒ်၊ ဇယားနှင့် ဇာတာခွင်ကိုသာ ပြသသည်။ ဟောကိန်း သို့မဟုတ် အဓိပ္ပာယ်ဖွင့်ဆိုချက် မပါဝင်ပါ။ စမ်းသပ်ဆဲ သရုပ်ပြစနစ် ဖြစ်သည်။",
+  "input_header": "မွေးဖွားမှု အချက်အလက်",
+  "example_note": "ကြိုတင်ဖြည့်ထားသည်မှာ စိတ်ကူးယဉ် ဥပမာ ဖြစ်သည် — လူတစ်ဦး၏ အချက်အလက် မဟုတ်ပါ။",
+  "birth_date": "မွေးသက္ကရာဇ် (ရက်စွဲ)",
+  "birth_time": "မွေးချိန် (နာရီ:မိနစ်:စက္ကန့်၊ ၂၄ နာရီစနစ်)",
+  "birthplace": "မွေးဖွားရာ မြို့",
+  "manual_place": "ကိုယ်တိုင် ထည့်သွင်းမည်",
+  "place_name": "နေရာအမည်",
+  "latitude": "လတ္တီတွဒ် (မြောက် +၊ တောင် −)",
+  "longitude": "လောင်ဂျီတွဒ် (အရှေ့ +၊ အနောက် −)",
+  "timezone": "စံတော်ချိန်ဇုန်",
+  "profile": "တွက်ချက်မှုပုံစံ",
+  "advanced": "အဆင့်မြင့် ဆက်တင်များ",
+  "ayanamsa": "အယနံသ (Ayanamsa)",
+  "node": "ရာဟု တွက်နည်း (Lunar node)",
+  "ephemeris_mode": "Ephemeris မုဒ်",
+  "sunrise": "နေထွက်ချိန် သတ်မှတ်ပုံ",
+  "calculate": "တွက်ချက်မည်",
+  "input_error": "ထည့်သွင်းချက် မှားယွင်းနေသည်",
+  "calc_error": "တွက်ချက်၍ မရပါ",
+  "profile_unavailable": "ဤတွက်ချက်မှုပုံစံကို အသုံးပြု၍ မရသေးပါ",
+  "tabs": ["ဇာတာခွင်", "ဂြိုဟ်တည်နေရာ", "နက္ခတ်", "ဘာဝ", "ပြက္ခဒိန်ဆိုင်ရာတွက်ချက်မှု", "ဆန်းကျမ်း", "တွက်ချက်မှုအချက်အလက်"],
+  "col": {
+    "graha": "ဂြိုဟ်", "longitude": "ဒီဂရီ (Nirayana)", "rasi": "ရာသီ", "in_rasi": "ရာသီအတွင်း ဒီဂရီ",
+    "speed": "အမြန်နှုန်း (°/ရက်)", "retro": "R", "nakshatra": "နက္ခတ်", "pada": "ပါဒ်",
+    "lord": "နက္ခတ်ရှင် ဂြိုဟ် (Vimsottari)", "house": "ဘာဝ", "occupants": "တည်ရှိသော ဂြိုဟ်များ",
+    "item": "အကြောင်းအရာ", "value": "ရလဒ်", "index": "အမှတ်", "rule": "စည်းမျဉ်း"
+  },
+  "pan": {
+    "tithi": "တိထီ", "paksha": "ပက္ခ", "paksha_tithi": "ပက္ခအတွင်း တိထီ", "yoga": "ယောဂ", "karana": "ကရဏ",
+    "weekday": "နေ့ (နေထွက်မှ နေထွက်)", "hora": "ဟောရာ", "hora_lord": "ဟောရာရှင် ဂြိုဟ်",
+    "sunrise": "နေထွက်ချိန်", "next_sunrise": "နောက်နေ့ နေထွက်ချိန်", "elapsed": "နေထွက်ပြီး ကြာချိန် (စက္ကန့်)", "duration": "နေ့တာ (စက္ကန့်)"
+  },
+  "opt": {
+    "mean": "ပျမ်းမျှ (Mean node)", "true": "အမှန် (True node)",
+    "moshier": "Moshier (ပါဝင်ပြီး)", "swiss_files": "Swiss Ephemeris ဒေတာဖိုင် (SE_EPHE_PATH လိုအပ်)",
+    "upper_limb_refraction": "နေဝန်းအပေါ်စွန်း + အလင်းယိုင် (upper limb, refraction)",
+    "disc_center_no_refraction": "နေဝန်းဗဟို၊ အလင်းယိုင်မပါ (disc centre)",
+    "hindu_rising": "Hindu rising (Swiss Ephemeris)",
+    "LAHIRI": "Lahiri (Chitrapaksha)", "LAHIRI_1940": "Lahiri 1940", "LAHIRI_VP285": "Lahiri VP285", "LAHIRI_ICRC": "Lahiri ICRC"
+  },
+  "chart_title": "ရာသီ ဇာတာခွင် (D-1)",
+  "label_note": "မြန်မာအမည်များသည် terminology_v0.2 မှ အဆိုပြုထားချက်များ ဖြစ်ပြီး ပညာရှင် အတည်ပြုချက် မရှိသေးပါ။ မြန်မာအမည် မရှိသေးလျှင် မူရင်းဝေါဟာရကို ပြသည်။",
+  "limitations": "ကန့်သတ်ချက်များ",
+  "sann_header": "ဆန်းကျမ်း နှင့် မြန်မာ့ရိုးရာ တွက်နည်း",
+  "print": "ပုံနှိပ်ရန် အစီရင်ခံစာ (HTML) ဒေါင်းလုဒ်",
+  "print_help": "ဒေါင်းလုဒ်ဖိုင်ကို ဘရောက်ဇာတွင်ဖွင့်ပြီး Print (Ctrl+P) ဖြင့် ပုံနှိပ် သို့မဟုတ် PDF အဖြစ် သိမ်းနိုင်သည်။",
+  "warnings": "သတိပြုရန်",
+  "info": {
+    "local": "ဒေသစံတော်ချိန်", "utc": "UTC", "place": "နေရာ", "coords": "ကိုဩဒိနိတ်",
+    "profile": "တွက်ချက်မှုပုံစံ", "rule_pack": "စည်းမျဉ်းအစု (rule pack)", "ephemeris": "Ephemeris (အမှန်တကယ် အသုံးပြုသည်)",
+    "ayanamsa": "အယနံသ", "node": "ရာဟု", "sunrise_conv": "နေထွက်ချိန် သတ်မှတ်ပုံ", "conventions": "တွက်ချက်ပုံ သဘောတူညီချက်များ",
+    "fingerprints": "အရင်းအမြစ် ဖိုင်များ (SHA-256)", "trace": "တွက်ချက်မှု မှတ်တမ်း (trace)", "sources": "ကိုးကားကျမ်း"
+  }
+}
